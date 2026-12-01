@@ -160,7 +160,7 @@ function writingPanel(lesson: Lesson, record: DayRecord, rerender: () => void, p
   textarea.value = record.writing ?? '';
   const counter = el('span', { class: 'counter' });
   const checklist = el('ul', { class: 'checklist' });
-  const button = el('button', { class: 'primary' }, record.writingDone ? 'Copiar prompt de correção de novo' : 'Copiar prompt de correção');
+  const button = el('button', { class: 'primary' }, record.writingDone ? 'Copiar de novo' : 'Copiar prompt de correção');
 
   let saveTimer: number | undefined;
   const update = () => {

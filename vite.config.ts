@@ -17,8 +17,8 @@ export default defineConfig({
         short_name: 'Daily English',
         description: 'Uma lição de inglês avançado por dia: aula curta, quiz e desafio de escrita ou conversa.',
         lang: 'pt-BR',
-        theme_color: '#0f172a',
-        background_color: '#0f172a',
+        theme_color: '#121212',
+        background_color: '#121212',
         display: 'standalone',
         start_url: base,
         scope: base,
@@ -31,6 +31,20 @@ export default defineConfig({
       workbox: {
         // Lessons are split into lazy chunks; precache all so the app works offline.
         globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}'],
+        // Cross-origin assets of the @ltmleo ecosystem: fonts and the shared <ltm-bar>.
+        // Cached at runtime so the installed app keeps its look offline.
+        runtimeCaching: [
+          {
+            urlPattern: ({ url }) => url.origin === 'https://fonts.googleapis.com' || url.origin === 'https://fonts.gstatic.com',
+            handler: 'CacheFirst',
+            options: { cacheName: 'google-fonts', expiration: { maxEntries: 20, maxAgeSeconds: 60 * 60 * 24 * 365 }, cacheableResponse: { statuses: [0, 200] } },
+          },
+          {
+            urlPattern: ({ url }) => url.href.startsWith('https://ltmleo.github.io/shared/'),
+            handler: 'StaleWhileRevalidate',
+            options: { cacheName: 'ltm-shared', cacheableResponse: { statuses: [0, 200] } },
+          },
+        ],
       },
     }),
   ],
