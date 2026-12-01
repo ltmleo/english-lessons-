@@ -1,6 +1,11 @@
 import type { DayRecord } from '../types';
 import type { Streak } from './progress';
 
+/** 🟩 right · 🟨 right with the chef's hint (a yolk!) · 🟥 wrong. */
+export function quizSquares(record: DayRecord): string {
+  return record.quiz.map((ok, i) => (!ok ? '🟥' : record.hints?.[i] ? '🟨' : '🟩')).join('');
+}
+
 export function shareText(opts: {
   puzzle: number;
   title: string;
@@ -10,7 +15,7 @@ export function shareText(opts: {
   url: string;
 }): string {
   const { puzzle, title, record, streak, history, url } = opts;
-  const quiz = record.quiz.map((ok) => (ok ? '🟩' : '🟥')).join('');
+  const quiz = quizSquares(record);
   const score = record.quiz.filter(Boolean).length;
   const challenges = [record.writingDone && '✍️ Escrita', record.speakingDone && '🗣️ Conversa']
     .filter(Boolean)

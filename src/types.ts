@@ -43,6 +43,9 @@ export interface DayRecord {
   quiz: boolean[];
   /** Option index chosen per question, to highlight wrong picks after reload. */
   picks?: number[];
+  /** Questions where the "Dica do Chef" hint was used (removes one wrong option). */
+  hints?: boolean[];
+  lessonSeen?: boolean;
   writing?: string;
   writingDone: boolean;
   speakingDone: boolean;

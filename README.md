@@ -2,15 +2,15 @@
 
 Parte da família [Omelette Au Fromage](https://ltmleo.github.io/omeletteaufromage/): uma lição de inglês avançado (C1) por dia, no formato de jogo diário: todo mundo recebe a **mesma lição na mesma data**, há **uma tentativa por pergunta** e a sua **sequência** cresce a cada dia concluído.
 
-Cada lição tem:
+Cada lição é uma "receita", jogada uma etapa por tela:
 
-1. **Aula** — explicação curta + 4 expressões-alvo com exemplos.
-2. **Quiz** — 5 perguntas, uma tentativa cada, com explicação.
-3. **Produção** (escolha uma ou as duas):
-   - ✍️ **Escrever** um texto cujo tema obriga a usar as expressões da aula. O app conta palavras, marca quais expressões você usou e gera um **prompt de correção** para colar no seu assistente de IA.
-   - 🗣️ **Conversar**: o app gera a **instrução completa para o agente** (personagem, cenário, regras, feedback final). Você cola no ChatGPT/Claude/Gemini, ativa o modo de voz e fala.
+1. 🥚 **Ingredientes** — por que importa + um cartão por expressão-alvo.
+2. 🍳 **Quiz** — 5 perguntas, uma tentativa cada. A **💡 Dica do Chef** elimina uma opção errada; acerto com dica vira 🟨 no compartilhamento (🟩 limpo, 🟥 erro).
+3. 🧀 **Prato principal** (escolha um ou os dois):
+   - ✍️ **Escrever** um texto cujo tema obriga a usar as expressões. Os "ingredientes" acendem quando usados e o app gera um **prompt de correção** para o seu assistente de IA.
+   - 🗣️ **Conversar**: o app gera a **instrução completa para o agente** (personagem, cenário, regras, feedback final). Cole no ChatGPT/Claude/Gemini e use o modo de voz.
 
-O dia conta para a sequência quando o quiz e pelo menos um desafio de produção estão completos. Ao final, **Compartilhar meu diário** gera um texto com emojis (resultado do quiz, sequência, últimos 14 dias) para divulgar.
+O dia conta para a sequência quando o quiz e pelo menos um prato estão completos. Na tela *Bon appétit!*, **Compartilhar meu prato** gera um texto com emojis (quiz, sequência, últimos 14 dias). Dicas do Chef rotativas aparecem no início e no desafio.
 
 O app **não chama nenhuma IA** — só gera prompts. Funciona offline e pode ser **instalado como app** (PWA): no celular, "Adicionar à tela inicial"; no desktop, o ícone de instalar na barra de endereço.
 
