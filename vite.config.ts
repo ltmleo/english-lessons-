@@ -11,9 +11,9 @@ export default defineConfig({
   plugins: [
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['icon.svg', 'apple-touch-icon.png'],
+      includeAssets: ['favicon.png', 'apple-touch-icon.png', 'omelette.png'],
       manifest: {
-        name: 'Daily English — uma lição por dia',
+        name: 'Omelette Au Fromage — Daily English',
         short_name: 'Daily English',
         description: 'Uma lição de inglês avançado por dia: aula curta, quiz e desafio de escrita ou conversa.',
         lang: 'pt-BR',

@@ -1,6 +1,6 @@
-# Daily English 🔥
+# Omelette Au Fromage — Daily English 🍳🔥
 
-Uma lição de inglês avançado (C1) por dia, no formato de jogo diário: todo mundo recebe a **mesma lição na mesma data**, há **uma tentativa por pergunta** e a sua **sequência** cresce a cada dia concluído.
+Parte da família [Omelette Au Fromage](https://ltmleo.github.io/omeletteaufromage/): uma lição de inglês avançado (C1) por dia, no formato de jogo diário: todo mundo recebe a **mesma lição na mesma data**, há **uma tentativa por pergunta** e a sua **sequência** cresce a cada dia concluído.
 
 Cada lição tem:
 

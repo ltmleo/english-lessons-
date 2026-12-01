@@ -60,7 +60,18 @@ function header(ctx: Ctx): HTMLElement {
   return el(
     'header',
     { class: 'top' },
-    el('div', {}, el('h1', {}, 'Daily English ', el('span', { class: 'num' }, `#${ctx.puzzle}`)), el('p', { class: 'muted' }, date)),
+    el(
+      'div',
+      { class: 'brand' },
+      el('img', { src: `${import.meta.env.BASE_URL}omelette.png`, alt: '', width: '56', height: '38' }),
+      el(
+        'div',
+        {},
+        el('span', { class: 'eyebrow' }, 'Omelette Au Fromage'),
+        el('h1', {}, 'Daily English ', el('span', { class: 'num' }, `#${ctx.puzzle}`)),
+        el('p', { class: 'muted' }, date),
+      ),
+    ),
     el('div', { class: 'streak', title: `Recorde: ${streak.best}` }, `🔥 ${streak.current}`),
   );
 }

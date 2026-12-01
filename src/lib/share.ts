@@ -17,7 +17,8 @@ export function shareText(opts: {
     .join(' · ');
   const days = history.map((d) => (d ? '🟧' : '⬜')).join('');
   return [
-    `Daily English #${puzzle} — ${title}`,
+    `🍳 Omelette Au Fromage — Daily English #${puzzle}`,
+    title,
     `🔥 Sequência: ${streak.current} ${streak.current === 1 ? 'dia' : 'dias'} · recorde ${streak.best}`,
     `Quiz ${quiz} ${score}/${record.quiz.length}`,
     challenges,
