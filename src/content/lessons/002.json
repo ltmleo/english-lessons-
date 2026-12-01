@@ -1,0 +1,111 @@
+{
+  "id": 2,
+  "title": "Inversion for emphasis",
+  "skill": "Negative inversion",
+  "hook": "Começar a frase com 'Never have I…' ou 'Not only… but also' é uma marca registrada de inglês avançado — muito usado em discursos, redações e e-mails formais.",
+  "intro": "In English, putting a negative or restrictive adverb at the start of a sentence forces the auxiliary verb before the subject, exactly like a question: \"Never have I seen…\", \"Rarely does she…\".\n\nThis structure adds drama and emphasis. Use it sparingly — once or twice in a text — or it starts to sound theatrical.",
+  "points": [
+    {
+      "expression": "Not only… but also…",
+      "meaning": "adds emphasis to two connected facts",
+      "example": "Not only did she finish early, but she also helped the others.",
+      "detect": [
+        "not only"
+      ]
+    },
+    {
+      "expression": "Never have I…",
+      "meaning": "emphasises a unique experience",
+      "example": "Never have I seen such a well-organised event.",
+      "detect": [
+        "never have i",
+        "never had i",
+        "never has",
+        "never had"
+      ]
+    },
+    {
+      "expression": "Little did I know…",
+      "meaning": "you were unaware of something important",
+      "example": "Little did I know that the interview would change my life.",
+      "detect": [
+        "little did"
+      ]
+    },
+    {
+      "expression": "Under no circumstances…",
+      "meaning": "a strong prohibition",
+      "example": "Under no circumstances should you share your password.",
+      "detect": [
+        "under no circumstances"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Choose the correct sentence.",
+      "options": [
+        "Not only speaks he French but German.",
+        "Not only he does speak French, but also German.",
+        "Not only does he speak French, but he also speaks German.",
+        "Not only he speaks French, but also German."
+      ],
+      "answer": 2,
+      "explanation": "After 'Not only' we invert: auxiliary (does) + subject (he) + verb."
+    },
+    {
+      "question": "\"Rarely ___ such a talented group of students.\"",
+      "options": [
+        "met we",
+        "have we met",
+        "we met",
+        "we have met"
+      ],
+      "answer": 1,
+      "explanation": "Negative adverbs like 'rarely' trigger inversion: 'have we met'."
+    },
+    {
+      "question": "\"Little ___ that the CEO was listening.\"",
+      "options": [
+        "did I know",
+        "I knew",
+        "knew I",
+        "I did know"
+      ],
+      "answer": 0,
+      "explanation": "'Little did I know' is the fixed inverted structure for something you didn't realise."
+    },
+    {
+      "question": "Which is a correct formal prohibition?",
+      "options": [
+        "In no circumstances you leave.",
+        "Under no circumstance leave should you.",
+        "Under no circumstances you should leave.",
+        "Under no circumstances should you leave the building."
+      ],
+      "answer": 3,
+      "explanation": "Inversion: 'should you' after 'Under no circumstances'."
+    },
+    {
+      "question": "When is inversion LEAST appropriate?",
+      "options": [
+        "A dramatic story opening",
+        "A persuasive speech",
+        "A quick text to a friend about lunch",
+        "A formal complaint letter"
+      ],
+      "answer": 2,
+      "explanation": "Inversion is formal and emphatic. In casual messages it sounds strange."
+    }
+  ],
+  "writing": {
+    "prompt": "Write a short speech (as if for a farewell party) about a colleague or friend who made a big difference in your life. Use inversion to add emphasis and emotion.",
+    "minWords": 120
+  },
+  "speaking": {
+    "scenario": "A job interview for a senior position at an international company. The interviewer asks about your proudest achievements and toughest moments.",
+    "aiRole": "Mr. Hughes, a formal and polished British interviewer who asks probing questions such as 'what surprised you most?' and 'what would you never do again?'",
+    "userRole": "A candidate telling compelling stories about their career.",
+    "goal": "Impress the interviewer with emphatic, well-structured stories using inversion naturally."
+  }
+}

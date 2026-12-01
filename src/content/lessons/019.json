@@ -1,0 +1,113 @@
+{
+  "id": 19,
+  "title": "Networking and small talk",
+  "skill": "Small talk that builds connections",
+  "hook": "Small talk parece fácil, mas é onde muitos brasileiros travam em eventos internacionais. Hoje você aprende a abrir, sustentar e encerrar uma conversa com naturalidade.",
+  "intro": "Small talk has three phases: opening, keeping it going, and closing gracefully. The hardest part for many learners is the transition and the exit — ending a conversation without sounding rude.\n\nNative speakers use specific phrases as signals. 'Speaking of which' links topics smoothly; 'It's been great chatting' signals a polite exit.",
+  "points": [
+    {
+      "expression": "So, what brings you here?",
+      "meaning": "a natural opener at events",
+      "example": "So, what brings you here — are you speaking today?",
+      "detect": [
+        "what brings you"
+      ]
+    },
+    {
+      "expression": "Speaking of which,…",
+      "meaning": "smoothly links to a related topic",
+      "example": "Speaking of which, have you tried the new café downstairs?",
+      "detect": [
+        "speaking of which"
+      ]
+    },
+    {
+      "expression": "I couldn't agree more",
+      "meaning": "strong agreement",
+      "example": "I couldn't agree more — the keynote was fantastic.",
+      "detect": [
+        "couldn't agree more",
+        "could not agree more"
+      ]
+    },
+    {
+      "expression": "It's been great chatting",
+      "meaning": "a polite way to end the conversation",
+      "example": "It's been great chatting — let's connect on LinkedIn.",
+      "detect": [
+        "great chatting",
+        "great talking",
+        "lovely chatting",
+        "nice chatting",
+        "nice talking"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What's a natural opener at a conference?",
+      "options": [
+        "Tell me about your family problems.",
+        "Why are you here alone?",
+        "What is your salary?",
+        "So, what brings you here?"
+      ],
+      "answer": 3,
+      "explanation": "It's open, friendly and relevant to the context."
+    },
+    {
+      "question": "Your partner mentions travelling to Lisbon. You want to talk about Portuguese food. You say:",
+      "options": [
+        "Anyway, food.",
+        "Change of subject: food.",
+        "Speaking of which, have you tried pastel de nata?",
+        "That is not interesting. Food?"
+      ],
+      "answer": 2,
+      "explanation": "'Speaking of which' links topics naturally."
+    },
+    {
+      "question": "\"I couldn't agree more\" means:",
+      "options": [
+        "I can't agree now",
+        "I completely agree",
+        "I partly agree",
+        "I disagree"
+      ],
+      "answer": 1,
+      "explanation": "It's a strong expression of agreement."
+    },
+    {
+      "question": "Which is the most polite way to end a conversation?",
+      "options": [
+        "It's been great chatting — I'll let you mingle.",
+        "OK, I'm leaving now.",
+        "I'm bored, bye.",
+        "You talk too much."
+      ],
+      "answer": 0,
+      "explanation": "It's warm and gives a reason to move on."
+    },
+    {
+      "question": "Which question keeps small talk going best?",
+      "options": [
+        "Yes or no?",
+        "Why?",
+        "Is that all?",
+        "How did you get into that field?"
+      ],
+      "answer": 3,
+      "explanation": "Open questions invite longer answers."
+    }
+  ],
+  "writing": {
+    "prompt": "Write a LinkedIn message to someone you met briefly at an event. Remind them of your conversation, build rapport and suggest a next step.",
+    "minWords": 110
+  },
+  "speaking": {
+    "scenario": "A coffee break at an international tech conference in Berlin. You approach a stranger by the coffee machine.",
+    "aiRole": "Ben, a friendly but slightly reserved software architect from Canada who opens up if you ask good questions.",
+    "userRole": "A conference attendee who wants to expand their network.",
+    "goal": "Open a conversation, find common ground, link topics smoothly and close the conversation gracefully."
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": 5,
+  "title": "Cleft sentences",
+  "skill": "Cleft sentences for focus",
+  "hook": "Em português mudamos a ordem das palavras para dar ênfase. Em inglês, usamos 'What I need is…' e 'It was… that…'. Isso deixa sua fala mais clara e persuasiva.",
+  "intro": "Cleft sentences split one idea into two parts to put the spotlight on one element. Compare: \"We need more time\" vs \"What we need is more time.\" The second version builds a little suspense and highlights the key point.\n\n'It'-clefts highlight a specific element, often to correct a misunderstanding: \"It wasn't the price that bothered me — it was the attitude.\"",
+  "points": [
+    {
+      "expression": "What I need/want/mean is…",
+      "meaning": "highlights the key point",
+      "example": "What I need is a clear plan.",
+      "detect": [
+        "what i need is",
+        "what i want is",
+        "what i mean is",
+        "what we need is",
+        "what i'm saying is"
+      ]
+    },
+    {
+      "expression": "It was… that…",
+      "meaning": "highlights who/what/when",
+      "example": "It was the CEO that approved the budget.",
+      "detect": [
+        "it was",
+        "it wasn't",
+        "it is",
+        "it's not"
+      ]
+    },
+    {
+      "expression": "The thing is,…",
+      "meaning": "introduces the real issue",
+      "example": "The thing is, we don't have enough data yet.",
+      "detect": [
+        "the thing is"
+      ]
+    },
+    {
+      "expression": "All I… is…",
+      "meaning": "emphasises that only one thing matters",
+      "example": "All I'm asking for is a little flexibility.",
+      "detect": [
+        "all i'm asking",
+        "all i want",
+        "all i need",
+        "all i did",
+        "all i said"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Choose the correct cleft sentence.",
+      "options": [
+        "What I need it is some rest.",
+        "What I need is some rest.",
+        "That I need is some rest.",
+        "What I need are is some rest."
+      ],
+      "answer": 1,
+      "explanation": "Structure: What + subject + verb + is + focus."
+    },
+    {
+      "question": "\"It wasn't the salary ___ made me leave; it was the culture.\"",
+      "options": [
+        "that",
+        "what",
+        "who",
+        "which it"
+      ],
+      "answer": 0,
+      "explanation": "It-clefts use 'that' (or 'who' for people): It wasn't the salary that…"
+    },
+    {
+      "question": "Which sentence emphasises WHO approved the plan?",
+      "options": [
+        "The director approved the plan.",
+        "The plan was approved.",
+        "Approved was the plan by the director.",
+        "It was the director who approved the plan."
+      ],
+      "answer": 3,
+      "explanation": "'It was X who…' puts the focus on the person."
+    },
+    {
+      "question": "\"___ is, nobody told us about the change.\"",
+      "options": [
+        "The fact what",
+        "What thing",
+        "The thing",
+        "The point it"
+      ],
+      "answer": 2,
+      "explanation": "'The thing is,…' introduces the real problem."
+    },
+    {
+      "question": "\"All I did ___ ask a question!\"",
+      "options": [
+        "is",
+        "was",
+        "has been",
+        "were"
+      ],
+      "answer": 1,
+      "explanation": "'All I did was…' — past context, so 'was'."
+    }
+  ],
+  "writing": {
+    "prompt": "Write a message to a friend (or a company's customer service) explaining a misunderstanding: what actually happened and what you really want now. Use cleft sentences to make your points clear.",
+    "minWords": 110
+  },
+  "speaking": {
+    "scenario": "A customer service call: you ordered a laptop online, it arrived damaged, and the replacement they sent is the wrong model.",
+    "aiRole": "Kevin, a polite but script-driven customer service agent who keeps misunderstanding the problem and offering the wrong solutions.",
+    "userRole": "A frustrated but civil customer.",
+    "goal": "Make the agent understand exactly what went wrong and what you want, using cleft sentences to correct misunderstandings."
+  }
+}

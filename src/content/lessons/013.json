@@ -1,0 +1,112 @@
+{
+  "id": 13,
+  "title": "Participle clauses",
+  "skill": "Participle clauses for concise writing",
+  "hook": "'Having finished the report, I went home.' Orações com particípio deixam o texto mais enxuto e sofisticado — um salto claro de nível na escrita.",
+  "intro": "Participle clauses replace longer clauses with a single participle, making your sentences more compact. \"After I had finished the report, I went home\" becomes \"Having finished the report, I went home.\"\n\nThe golden rule: the subject of the participle must be the same as the subject of the main clause. \"Walking down the street, the trees looked beautiful\" is wrong — the trees weren't walking!",
+  "points": [
+    {
+      "expression": "Having + past participle,…",
+      "meaning": "an action completed before another",
+      "example": "Having lived abroad, she understands cultural differences.",
+      "detect": [
+        "having"
+      ]
+    },
+    {
+      "expression": "Given (that)…",
+      "meaning": "considering this fact",
+      "example": "Given the budget cuts, we need to prioritise.",
+      "detect": [
+        "given that",
+        "given the",
+        "given how",
+        "given our",
+        "given my"
+      ]
+    },
+    {
+      "expression": "Considering…",
+      "meaning": "taking into account",
+      "example": "Considering the circumstances, you did very well.",
+      "detect": [
+        "considering"
+      ]
+    },
+    {
+      "expression": "Faced with…",
+      "meaning": "when confronted by",
+      "example": "Faced with rising costs, the company cut staff.",
+      "detect": [
+        "faced with"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Choose the correct sentence.",
+      "options": [
+        "Having finished the exam, the room was empty.",
+        "Having finished the exam, the students left the room.",
+        "Finished having the exam, students left.",
+        "Having finish the exam, the students left."
+      ],
+      "answer": 1,
+      "explanation": "The subject (students) did the action of finishing."
+    },
+    {
+      "question": "\"___ the circumstances, the result was quite good.\"",
+      "options": [
+        "Considering",
+        "Considered",
+        "Having considered of",
+        "To consider"
+      ],
+      "answer": 0,
+      "explanation": "'Considering X' = taking X into account."
+    },
+    {
+      "question": "\"___ a choice between quitting and failing, he quit.\"",
+      "options": [
+        "Having faced at",
+        "Facing to",
+        "Faced to",
+        "Faced with"
+      ],
+      "answer": 3,
+      "explanation": "'Faced with' = confronted by."
+    },
+    {
+      "question": "What's wrong with: 'Driving to work, a deer jumped in front of my car'?",
+      "options": [
+        "Nothing",
+        "It needs a comma after 'deer'",
+        "It suggests the deer was driving",
+        "It should be 'Drove to work'"
+      ],
+      "answer": 2,
+      "explanation": "A dangling participle: the main subject must do the participle action."
+    },
+    {
+      "question": "\"___ that we have little time, let's focus on the essentials.\"",
+      "options": [
+        "Giving",
+        "Given",
+        "Having give",
+        "Gave"
+      ],
+      "answer": 1,
+      "explanation": "'Given that' = considering the fact that."
+    }
+  ],
+  "writing": {
+    "prompt": "Write a short report on how your team, class or family handled a difficult situation. Use participle clauses to make your writing concise and formal.",
+    "minWords": 130
+  },
+  "speaking": {
+    "scenario": "A job interview using the STAR method (Situation, Task, Action, Result) for a management role.",
+    "aiRole": "Ms. Clarke, a structured HR interviewer who asks for specific examples of crisis management and decision-making.",
+    "userRole": "A candidate describing professional experiences.",
+    "goal": "Tell concise, well-structured stories using participle clauses like 'Having…', 'Given…', 'Faced with…'."
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "id": 30,
+  "title": "Apologising and taking responsibility",
+  "skill": "Owning your mistakes",
+  "hook": "Pedir desculpas de forma profissional — sem drama e sem desculpas esfarrapadas — gera confiança. É uma das habilidades mais valorizadas em ambientes internacionais.",
+  "intro": "A professional apology in English has four parts: acknowledge the mistake, take responsibility (without excuses), explain what you'll do to fix it, and commit to preventing it from happening again.\n\nAvoid non-apologies like \"I'm sorry if you were offended\" — they shift responsibility to the other person.",
+  "points": [
+    {
+      "expression": "I take full responsibility for…",
+      "meaning": "formal ownership of a mistake",
+      "example": "I take full responsibility for the delay.",
+      "detect": [
+        "take full responsibility",
+        "take responsibility",
+        "taking responsibility"
+      ]
+    },
+    {
+      "expression": "That's on me",
+      "meaning": "informal: it's my fault",
+      "example": "I forgot to send the invite — that's on me.",
+      "detect": [
+        "that's on me",
+        "that one's on me",
+        "it's on me"
+      ]
+    },
+    {
+      "expression": "Let me make it right",
+      "meaning": "offer to fix the problem",
+      "example": "I'm really sorry about this. Let me make it right.",
+      "detect": [
+        "make it right",
+        "make it up to you"
+      ]
+    },
+    {
+      "expression": "It won't happen again",
+      "meaning": "commitment to prevent repetition",
+      "example": "I've set up reminders — it won't happen again.",
+      "detect": [
+        "won't happen again",
+        "will not happen again"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which is a genuine apology?",
+      "options": [
+        "Mistakes were made.",
+        "I'm sorry if you feel upset.",
+        "I'm sorry — I missed the deadline and that's on me.",
+        "Sorry, but it wasn't really my fault."
+      ],
+      "answer": 2,
+      "explanation": "It acknowledges the mistake and takes ownership."
+    },
+    {
+      "question": "Why is 'I'm sorry if you were offended' considered a non-apology?",
+      "options": [
+        "It's grammatically wrong",
+        "It shifts responsibility to the other person",
+        "It's too long",
+        "It's too formal"
+      ],
+      "answer": 1,
+      "explanation": "It implies the problem is the other person's reaction."
+    },
+    {
+      "question": "\"I take ___ responsibility for the error.\"",
+      "options": [
+        "full",
+        "complete of",
+        "all of",
+        "whole"
+      ],
+      "answer": 0,
+      "explanation": "'Take full responsibility' is the standard collocation."
+    },
+    {
+      "question": "What usually comes AFTER taking responsibility in a professional apology?",
+      "options": [
+        "Blaming a colleague",
+        "Changing the subject",
+        "Asking for a raise",
+        "Explaining how you'll fix it"
+      ],
+      "answer": 3,
+      "explanation": "Acknowledge → own → fix → prevent."
+    },
+    {
+      "question": "\"I'm so sorry I forgot your birthday. Let me ___ it up to you.\"",
+      "options": [
+        "do",
+        "get",
+        "make",
+        "take"
+      ],
+      "answer": 2,
+      "explanation": "'Make it up to someone' = compensate them."
+    }
+  ],
+  "writing": {
+    "prompt": "You made a mistake at work (or with a friend) that caused real problems for others. Write an apology message that takes responsibility and proposes a solution.",
+    "minWords": 120
+  },
+  "speaking": {
+    "scenario": "A tense call with an important client: your team made a mistake that delayed their product launch by a week.",
+    "aiRole": "Diane, an angry and disappointed client who wants to understand what happened and is considering ending the contract.",
+    "userRole": "The account manager responsible for the client.",
+    "goal": "Apologise professionally, take responsibility, propose a solution and rebuild trust."
+  }
+}

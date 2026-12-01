@@ -1,0 +1,121 @@
+{
+  "id": 21,
+  "title": "Describing trends and data",
+  "skill": "Talking about numbers",
+  "hook": "Apresentar gráficos e resultados em inglês exige um vocabulário próprio. 'Subiu muito' vira 'rose sharply'; 'estabilizou' vira 'levelled off'.",
+  "intro": "When presenting data, precise verbs and adverbs replace vague words like 'went up a lot'. Verbs (rise, fall, level off, peak) combine with adverbs (sharply, steadily, slightly) or become nouns (a sharp rise, a steady decline).\n\nPrepositions matter too: 'rose BY 10%' (the change) vs 'rose TO 50%' (the final value).",
+  "points": [
+    {
+      "expression": "rise/fall sharply",
+      "meaning": "change quickly and significantly",
+      "example": "Sales rose sharply in the last quarter.",
+      "detect": [
+        "sharply",
+        "sharp rise",
+        "sharp fall",
+        "sharp drop",
+        "sharp increase"
+      ]
+    },
+    {
+      "expression": "a steady decline / increase",
+      "meaning": "gradual, consistent change",
+      "example": "There has been a steady decline in newspaper readership.",
+      "detect": [
+        "steady",
+        "steadily"
+      ]
+    },
+    {
+      "expression": "level off",
+      "meaning": "stop changing and become stable",
+      "example": "After months of growth, prices levelled off.",
+      "detect": [
+        "level off",
+        "levelled off",
+        "leveled off",
+        "levelling off",
+        "leveling off",
+        "levels off"
+      ]
+    },
+    {
+      "expression": "account for",
+      "meaning": "represent a proportion of",
+      "example": "Mobile users account for 70% of our traffic.",
+      "detect": [
+        "account for",
+        "accounts for",
+        "accounted for",
+        "accounting for"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "\"Unemployment rose ___ 8% to 10%.\"",
+      "options": [
+        "of",
+        "from",
+        "at",
+        "in"
+      ],
+      "answer": 1,
+      "explanation": "'From X to Y' describes the starting and final values."
+    },
+    {
+      "question": "\"Profits increased ___ 5%.\" (the size of the change)",
+      "options": [
+        "by",
+        "to",
+        "of",
+        "in"
+      ],
+      "answer": 0,
+      "explanation": "'By' describes the amount of change."
+    },
+    {
+      "question": "\"After rising quickly, the number of users ___ at around 2 million.\"",
+      "options": [
+        "levelled out to",
+        "levelled up",
+        "levelled down",
+        "levelled off"
+      ],
+      "answer": 3,
+      "explanation": "'Level off' = stop rising and stabilise."
+    },
+    {
+      "question": "\"Young people ___ 40% of our customers.\"",
+      "options": [
+        "represent of",
+        "account on",
+        "account for",
+        "count to"
+      ],
+      "answer": 2,
+      "explanation": "'Account for' = make up a proportion."
+    },
+    {
+      "question": "Which is a correct noun phrase?",
+      "options": [
+        "a sharp raise of prices",
+        "a sharp rise in prices",
+        "a rising sharp of prices",
+        "a sharply rise of prices"
+      ],
+      "answer": 1,
+      "explanation": "Adjective + noun + 'in': 'a sharp rise in'."
+    }
+  ],
+  "writing": {
+    "prompt": "Choose a topic you know (your city, your company, a hobby, the economy). Describe how something has changed over the past five years as if presenting a chart. Use precise trend language.",
+    "minWords": 120
+  },
+  "speaking": {
+    "scenario": "A quarterly results presentation to stakeholders. You present the numbers and answer questions.",
+    "aiRole": "Mr. Patel, a detail-oriented investor who asks for exact figures, comparisons and explanations for each trend.",
+    "userRole": "A manager presenting quarterly results.",
+    "goal": "Present trends precisely and explain the reasons behind them using today's vocabulary."
+  }
+}

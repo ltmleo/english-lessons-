@@ -1,0 +1,112 @@
+{
+  "id": 7,
+  "title": "Disagreeing diplomatically",
+  "skill": "Polite disagreement",
+  "hook": "Discordar de forma direta demais soa rude em inglês; concordar com tudo faz você parecer sem opinião. O segredo é discordar com elegância.",
+  "intro": "English-speaking professional cultures, especially British and American corporate ones, value disagreement that is softened. A blunt \"You're wrong\" can damage relationships; \"I see where you're coming from, but…\" keeps the discussion constructive.\n\nThe structure is usually: acknowledge → contrast → your view.",
+  "points": [
+    {
+      "expression": "I take your point, but…",
+      "meaning": "you acknowledge the argument before disagreeing",
+      "example": "I take your point, but the numbers tell a different story.",
+      "detect": [
+        "i take your point",
+        "take your point"
+      ]
+    },
+    {
+      "expression": "I'm not sure I'd go that far",
+      "meaning": "you partially disagree with a strong claim",
+      "example": "It's a risk, but I'm not sure I'd go that far.",
+      "detect": [
+        "not sure i'd go that far",
+        "wouldn't go that far",
+        "wouldn't go so far"
+      ]
+    },
+    {
+      "expression": "I see where you're coming from",
+      "meaning": "you understand their reasons",
+      "example": "I see where you're coming from, but we need to think long-term.",
+      "detect": [
+        "see where you're coming from",
+        "where you're coming from"
+      ]
+    },
+    {
+      "expression": "With all due respect,…",
+      "meaning": "formal and strong disagreement (use carefully!)",
+      "example": "With all due respect, that's not what the data shows.",
+      "detect": [
+        "with all due respect"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Your colleague says: 'This project is a total failure.' The most diplomatic reply is:",
+      "options": [
+        "That's nonsense.",
+        "Whatever you say.",
+        "You're totally wrong.",
+        "I'm not sure I'd go that far — some parts went well."
+      ],
+      "answer": 3,
+      "explanation": "'I'm not sure I'd go that far' softens disagreement with an exaggerated claim."
+    },
+    {
+      "question": "Which phrase acknowledges the other person's reasons?",
+      "options": [
+        "I couldn't care less.",
+        "That's beside the point.",
+        "I see where you're coming from.",
+        "Let's agree to disagree."
+      ],
+      "answer": 2,
+      "explanation": "It shows empathy before you present your own view."
+    },
+    {
+      "question": "'With all due respect' is best described as:",
+      "options": [
+        "a sign of total agreement",
+        "formal and often signals strong disagreement",
+        "only used with friends",
+        "very casual and friendly"
+      ],
+      "answer": 1,
+      "explanation": "Ironically, it often comes before a firm disagreement. Use it sparingly."
+    },
+    {
+      "question": "\"I take your ___, but I still think we should wait.\"",
+      "options": [
+        "point",
+        "view of",
+        "opinion",
+        "idea"
+      ],
+      "answer": 0,
+      "explanation": "The fixed expression is 'I take your point'."
+    },
+    {
+      "question": "What's the typical structure of diplomatic disagreement?",
+      "options": [
+        "Insult → fact → apology",
+        "Agree → agree → agree",
+        "Your view → their view → silence",
+        "Acknowledge → contrast → your view"
+      ],
+      "answer": 3,
+      "explanation": "Acknowledge their view, signal contrast (but/however), then give yours."
+    }
+  ],
+  "writing": {
+    "prompt": "Someone wrote online: 'Learning English is useless now because AI translates everything.' Write a reply that disagrees respectfully and persuasively.",
+    "minWords": 130
+  },
+  "speaking": {
+    "scenario": "A team debate about whether the company should return to the office five days a week.",
+    "aiRole": "Richard, a senior director who strongly supports full return to the office and states his views forcefully, sometimes exaggerating.",
+    "userRole": "An employee who disagrees with full return but needs to keep a good relationship with Richard.",
+    "goal": "Disagree clearly but diplomatically, and try to reach a compromise."
+  }
+}

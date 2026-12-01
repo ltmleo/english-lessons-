@@ -1,0 +1,114 @@
+{
+  "id": 29,
+  "title": "Describing personality",
+  "skill": "Character adjectives and idioms",
+  "hook": "Descrever pessoas vai muito além de 'nice' e 'smart'. Expressões como 'level-headed' e 'set in their ways' são essenciais para falar de colegas, chefes e amigos.",
+  "intro": "Precise personality vocabulary helps in interviews (\"How would your colleagues describe you?\"), references and everyday conversations. Many of the most useful descriptions are compound adjectives or idioms.\n\nNotice the connotation: 'set in their ways' is mildly negative, while 'down-to-earth' is a compliment.",
+  "points": [
+    {
+      "expression": "down-to-earth",
+      "meaning": "practical, humble and unpretentious",
+      "example": "Despite being famous, she's really down-to-earth.",
+      "detect": [
+        "down-to-earth",
+        "down to earth"
+      ]
+    },
+    {
+      "expression": "level-headed",
+      "meaning": "calm and sensible, especially under pressure",
+      "example": "We need a level-headed person to handle the crisis.",
+      "detect": [
+        "level-headed",
+        "level headed"
+      ]
+    },
+    {
+      "expression": "set in your ways",
+      "meaning": "unwilling to change habits",
+      "example": "My grandfather is quite set in his ways.",
+      "detect": [
+        "set in his ways",
+        "set in her ways",
+        "set in their ways",
+        "set in my ways",
+        "set in your ways"
+      ]
+    },
+    {
+      "expression": "a people person",
+      "meaning": "someone who enjoys and is good with people",
+      "example": "He's a real people person — perfect for sales.",
+      "detect": [
+        "people person"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Your manager stays calm in every crisis. She is:",
+      "options": [
+        "hot-headed",
+        "level-headed",
+        "headstrong",
+        "big-headed"
+      ],
+      "answer": 1,
+      "explanation": "'Level-headed' = calm and sensible."
+    },
+    {
+      "question": "A famous actor who is humble and easy to talk to is:",
+      "options": [
+        "down-to-earth",
+        "low-down",
+        "earth-shaking",
+        "down-hearted"
+      ],
+      "answer": 0,
+      "explanation": "'Down-to-earth' = humble and practical."
+    },
+    {
+      "question": "\"My uncle refuses to use a smartphone. He's very ___.\"",
+      "options": [
+        "on his set ways",
+        "set on his way",
+        "in his set",
+        "set in his ways"
+      ],
+      "answer": 3,
+      "explanation": "'Set in one's ways' = resistant to change."
+    },
+    {
+      "question": "Which job suits 'a people person' best?",
+      "options": [
+        "Lighthouse keeper",
+        "Solo researcher",
+        "Customer success manager",
+        "Night-shift data analyst working alone"
+      ],
+      "answer": 2,
+      "explanation": "People persons thrive in roles with lots of interaction."
+    },
+    {
+      "question": "Which description is slightly NEGATIVE?",
+      "options": [
+        "down-to-earth",
+        "set in his ways",
+        "level-headed",
+        "a people person"
+      ],
+      "answer": 1,
+      "explanation": "Being set in your ways suggests inflexibility."
+    }
+  ],
+  "writing": {
+    "prompt": "Write a recommendation letter (or a description) for a friend or colleague applying for a job. Describe their personality precisely and honestly.",
+    "minWords": 120
+  },
+  "speaking": {
+    "scenario": "A job interview where the interviewer focuses on personality and teamwork.",
+    "aiRole": "Sophie, an HR interviewer who asks how colleagues would describe you, what kind of people you work best with, and about a difficult colleague you've worked with.",
+    "userRole": "A candidate describing yourself and others.",
+    "goal": "Describe personalities (yours and others') with precise vocabulary and idioms."
+  }
+}

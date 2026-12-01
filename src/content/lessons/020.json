@@ -1,0 +1,121 @@
+{
+  "id": 20,
+  "title": "The formal subjunctive",
+  "skill": "Subjunctive and formal structures",
+  "hook": "'It's essential that he be on time' parece errado, mas é inglês formal correto. O subjuntivo aparece em documentos, contratos e e-mails corporativos.",
+  "intro": "After certain verbs and adjectives that express importance or demands (suggest, insist, recommend, essential, vital), formal English uses the base form of the verb for all subjects: \"I recommend that she attend the meeting\" — not 'attends'.\n\n'Were' is used for all persons in hypothetical situations, and 'were it not for' is a formal inverted conditional.",
+  "points": [
+    {
+      "expression": "suggest / recommend / insist that + base verb",
+      "meaning": "formal demand or recommendation",
+      "example": "I recommend that he attend the training.",
+      "detect": [
+        "recommend that",
+        "suggest that",
+        "insist that",
+        "insisted that",
+        "suggested that",
+        "recommended that"
+      ]
+    },
+    {
+      "expression": "It is essential/vital that + base verb",
+      "meaning": "stresses importance",
+      "example": "It is essential that every employee be informed.",
+      "detect": [
+        "essential that",
+        "vital that",
+        "crucial that",
+        "imperative that",
+        "important that"
+      ]
+    },
+    {
+      "expression": "If I were…",
+      "meaning": "hypothetical (formal, all persons)",
+      "example": "If I were in charge, I would change the policy.",
+      "detect": [
+        "if i were",
+        "if he were",
+        "if she were",
+        "if it were",
+        "if we were"
+      ]
+    },
+    {
+      "expression": "Were it not for…",
+      "meaning": "formal 'if it weren't for'",
+      "example": "Were it not for your help, we would have failed.",
+      "detect": [
+        "were it not for"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "\"The manager insisted that he ___ the report by Monday.\"",
+      "options": [
+        "submit",
+        "will submit",
+        "submits",
+        "submitted to"
+      ],
+      "answer": 0,
+      "explanation": "Formal subjunctive: base form (submit) for all subjects."
+    },
+    {
+      "question": "\"It's vital that she ___ informed immediately.\"",
+      "options": [
+        "will be",
+        "is",
+        "being",
+        "be"
+      ],
+      "answer": 3,
+      "explanation": "Subjunctive uses 'be' for all subjects."
+    },
+    {
+      "question": "\"___ for the rain, we would have had the party outside.\"",
+      "options": [
+        "If not it were",
+        "Was it not",
+        "Were it not",
+        "Had it not"
+      ],
+      "answer": 2,
+      "explanation": "'Were it not for' = if it weren't for."
+    },
+    {
+      "question": "\"If I ___ you, I'd accept the offer.\"",
+      "options": [
+        "would be",
+        "were",
+        "be",
+        "am"
+      ],
+      "answer": 1,
+      "explanation": "'If I were you' is the standard form for advice."
+    },
+    {
+      "question": "Which sentence is in formal style?",
+      "options": [
+        "We recommend that each guest arrive 30 minutes early.",
+        "Guests should, like, arrive early.",
+        "We recommend each guest arrives early, OK?",
+        "Arrive early, guys."
+      ],
+      "answer": 0,
+      "explanation": "'Recommend that + base form' is formal and correct."
+    }
+  ],
+  "writing": {
+    "prompt": "Write a formal set of recommendations (as if from a consultant) for a company that wants to improve employee well-being. Use the subjunctive and formal structures.",
+    "minWords": 130
+  },
+  "speaking": {
+    "scenario": "A formal board meeting where you present recommendations to fix a failing branch of the company.",
+    "aiRole": "Mrs. Whitfield, a demanding board chair who asks what exactly you recommend, why it's essential, and what would happen otherwise.",
+    "userRole": "A consultant presenting formal recommendations.",
+    "goal": "Present formal, well-argued recommendations using the subjunctive and 'were it not for'."
+  }
+}

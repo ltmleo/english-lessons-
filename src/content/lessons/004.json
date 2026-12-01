@@ -1,0 +1,122 @@
+{
+  "id": 4,
+  "title": "Phrasal verbs for meetings",
+  "skill": "Business phrasal verbs",
+  "hook": "Em reuniões com nativos, os phrasal verbs aparecem o tempo todo. Quem só usa os verbos 'formais' (discuss, resolve, postpone) soa travado.",
+  "intro": "Native speakers in meetings rarely say \"we need to resolve these details\" — they say \"we need to iron out the details\". Phrasal verbs make your speech sound natural and fluent.\n\nToday's verbs cover the life cycle of a meeting topic: raising it, discussing it, resisting it, and following up.",
+  "points": [
+    {
+      "expression": "bring up",
+      "meaning": "to mention a topic",
+      "example": "I'd like to bring up the issue of overtime.",
+      "detect": [
+        "bring up",
+        "brought up",
+        "bringing up",
+        "bring it up",
+        "brings up"
+      ]
+    },
+    {
+      "expression": "iron out",
+      "meaning": "to resolve small problems or details",
+      "example": "We still need to iron out a few details in the contract.",
+      "detect": [
+        "iron out",
+        "ironed out",
+        "ironing out",
+        "iron it out",
+        "iron them out"
+      ]
+    },
+    {
+      "expression": "push back (on)",
+      "meaning": "to resist or disagree with a proposal",
+      "example": "Legal pushed back on the new deadline.",
+      "detect": [
+        "push back",
+        "pushed back",
+        "pushing back",
+        "pushes back"
+      ]
+    },
+    {
+      "expression": "follow up on",
+      "meaning": "to check progress after an initial action",
+      "example": "I'll follow up on this with the vendor tomorrow.",
+      "detect": [
+        "follow up",
+        "followed up",
+        "following up",
+        "follows up"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "\"Can I ___ something that's been worrying me?\"",
+      "options": [
+        "bring up",
+        "bring on",
+        "bring about",
+        "bring off"
+      ],
+      "answer": 0,
+      "explanation": "'Bring up' = mention a topic."
+    },
+    {
+      "question": "\"The client ___ on the price, so we need a new offer.\"",
+      "options": [
+        "pushed out",
+        "pushed off",
+        "pushed up",
+        "pushed back"
+      ],
+      "answer": 3,
+      "explanation": "'Push back on' = resist a proposal."
+    },
+    {
+      "question": "\"Let's ___ the remaining issues before we sign.\"",
+      "options": [
+        "iron through",
+        "iron in",
+        "iron out",
+        "iron off"
+      ],
+      "answer": 2,
+      "explanation": "'Iron out' = resolve the details."
+    },
+    {
+      "question": "\"Did anyone ___ the email from finance?\"",
+      "options": [
+        "follow up to",
+        "follow up on",
+        "follow after",
+        "follow on"
+      ],
+      "answer": 1,
+      "explanation": "'Follow up on' something = check progress on it."
+    },
+    {
+      "question": "Which sentence is grammatically correct?",
+      "options": [
+        "We need to iron them out.",
+        "We need iron out them.",
+        "We need to out iron them.",
+        "We need to iron out them."
+      ],
+      "answer": 0,
+      "explanation": "With separable phrasal verbs, pronouns go in the middle: 'iron them out'."
+    }
+  ],
+  "writing": {
+    "prompt": "Write an email to your team summarising a meeting you just had: what was brought up, what concerns people had, what still needs to be resolved and who will follow up.",
+    "minWords": 120
+  },
+  "speaking": {
+    "scenario": "A weekly project meeting where a new tool is being proposed. Budget is tight and some people are resistant to change.",
+    "aiRole": "Priya, an energetic project manager running the meeting, who invites opinions, raises objections from other departments and assigns action items.",
+    "userRole": "A team member who supports the new tool but has some concerns.",
+    "goal": "Discuss the proposal, raise concerns, resist one idea, and agree on next steps."
+  }
+}

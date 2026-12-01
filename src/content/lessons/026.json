@@ -1,0 +1,113 @@
+{
+  "id": 26,
+  "title": "Talking about the future with probability",
+  "skill": "Future probability",
+  "hook": "Em vez de só 'will' e 'maybe', o inglês avançado usa 'bound to', 'on the verge of', 'there's every chance'… expressões que mostram o grau de certeza.",
+  "intro": "Advanced speakers calibrate how certain they are about the future. 'Bound to' expresses near-certainty; 'likely to' expresses probability; 'on the verge of' means very close to happening; 'there's every chance' expresses strong likelihood.\n\nThese structures make predictions sound more thoughtful than simply using 'will' and 'maybe'.",
+  "points": [
+    {
+      "expression": "be bound to",
+      "meaning": "almost certain to happen",
+      "example": "With this traffic, we're bound to be late.",
+      "detect": [
+        "bound to"
+      ]
+    },
+    {
+      "expression": "be (un)likely to",
+      "meaning": "probable / improbable",
+      "example": "Interest rates are likely to fall next year.",
+      "detect": [
+        "likely to",
+        "unlikely to"
+      ]
+    },
+    {
+      "expression": "on the verge of",
+      "meaning": "very close to happening",
+      "example": "The company is on the verge of bankruptcy.",
+      "detect": [
+        "on the verge of",
+        "on the brink of"
+      ]
+    },
+    {
+      "expression": "There's every chance (that)…",
+      "meaning": "it is very likely",
+      "example": "There's every chance that remote work will become the norm.",
+      "detect": [
+        "every chance",
+        "a good chance",
+        "little chance",
+        "a fair chance"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "\"She's so talented — she's ___ get the job.\"",
+      "options": [
+        "bound for",
+        "binding to",
+        "bound to",
+        "bounded to"
+      ],
+      "answer": 2,
+      "explanation": "'Bound to' = almost certain."
+    },
+    {
+      "question": "\"Scientists are ___ a major breakthrough.\" (very close)",
+      "options": [
+        "at the verge of",
+        "on the verge of",
+        "on the edge to",
+        "in the verge of"
+      ],
+      "answer": 1,
+      "explanation": "'On the verge of' = about to happen."
+    },
+    {
+      "question": "\"Prices are ___ to go down this year.\" (probably not)",
+      "options": [
+        "unlikely",
+        "unlikelihood",
+        "not likely to be",
+        "unlike"
+      ],
+      "answer": 0,
+      "explanation": "'Be unlikely to + verb' = probably won't."
+    },
+    {
+      "question": "\"There's ___ chance it will rain — take an umbrella.\"",
+      "options": [
+        "all",
+        "whole",
+        "each",
+        "every"
+      ],
+      "answer": 3,
+      "explanation": "'There's every chance' = it's very likely."
+    },
+    {
+      "question": "Which expresses the HIGHEST certainty?",
+      "options": [
+        "We're unlikely to win.",
+        "There's a slight chance we'll win.",
+        "We're bound to win.",
+        "We might win."
+      ],
+      "answer": 2,
+      "explanation": "'Bound to' expresses near-certainty."
+    }
+  ],
+  "writing": {
+    "prompt": "How will your profession (or your city) change in the next 10 years? Write predictions with different levels of certainty.",
+    "minWords": 130
+  },
+  "speaking": {
+    "scenario": "A panel discussion at a tech conference about the future of work and artificial intelligence.",
+    "aiRole": "Professor Lee, the panel moderator, a futurist who asks for bold predictions and then challenges how certain you really are.",
+    "userRole": "A panellist with professional experience in your field.",
+    "goal": "Make well-calibrated predictions using bound to, likely to, on the verge of and there's every chance."
+  }
+}

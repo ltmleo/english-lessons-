@@ -1,0 +1,109 @@
+{
+  "id": 15,
+  "title": "Narrative tenses and time markers",
+  "skill": "Storytelling",
+  "hook": "Contar uma boa história em inglês exige mais que o past simple. Hoje você aprende marcadores que dão ritmo e suspense às suas narrativas.",
+  "intro": "Great storytellers in English mix narrative tenses (past simple, past continuous, past perfect) and use time markers to control the rhythm: building suspense, creating surprise and revealing the outcome.\n\n'No sooner… than' is formal and uses inversion; 'as it turned out' reveals an unexpected outcome.",
+  "points": [
+    {
+      "expression": "By the time…",
+      "meaning": "before or at the moment something happened (often + past perfect)",
+      "example": "By the time we arrived, the show had already started.",
+      "detect": [
+        "by the time"
+      ]
+    },
+    {
+      "expression": "No sooner had… than…",
+      "meaning": "one thing happened immediately after another",
+      "example": "No sooner had I sat down than the phone rang.",
+      "detect": [
+        "no sooner"
+      ]
+    },
+    {
+      "expression": "all of a sudden",
+      "meaning": "unexpectedly, suddenly",
+      "example": "We were chatting when, all of a sudden, the lights went out.",
+      "detect": [
+        "all of a sudden"
+      ]
+    },
+    {
+      "expression": "as it turned out",
+      "meaning": "reveals what was discovered later",
+      "example": "As it turned out, the 'stranger' was my cousin.",
+      "detect": [
+        "as it turned out",
+        "it turned out"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "\"By the time the police arrived, the thief ___.\"",
+      "options": [
+        "was escape",
+        "escaped",
+        "has escaped",
+        "had escaped"
+      ],
+      "answer": 3,
+      "explanation": "'By the time' + past simple, then past perfect for the earlier action."
+    },
+    {
+      "question": "\"No sooner ___ the house than it started to rain.\"",
+      "options": [
+        "did we leave",
+        "we had left",
+        "had we left",
+        "we left"
+      ],
+      "answer": 2,
+      "explanation": "'No sooner' triggers inversion with past perfect: had we left… than…"
+    },
+    {
+      "question": "\"We were worried about the interview, but ___, it went perfectly.\"",
+      "options": [
+        "as it turns over",
+        "as it turned out",
+        "as turning out",
+        "as it turned"
+      ],
+      "answer": 1,
+      "explanation": "'As it turned out' reveals the actual outcome."
+    },
+    {
+      "question": "Which tense is used for background actions in a story?",
+      "options": [
+        "Past continuous",
+        "Present simple",
+        "Present perfect",
+        "Future simple"
+      ],
+      "answer": 0,
+      "explanation": "Past continuous sets the scene: 'It was raining and people were rushing home…'"
+    },
+    {
+      "question": "Choose the correct sentence.",
+      "options": [
+        "No sooner did she arrived than she was asked to leave.",
+        "No sooner she arrived when she was asked to leave.",
+        "No sooner had she arrived when she was asked to leave.",
+        "No sooner had she arrived than she was asked to leave."
+      ],
+      "answer": 3,
+      "explanation": "The pair is 'No sooner… than', with inversion."
+    }
+  ],
+  "writing": {
+    "prompt": "Write a short story (true or invented) about a trip that didn't go as planned. Use narrative tenses and today's time markers to build suspense.",
+    "minWords": 150
+  },
+  "speaking": {
+    "scenario": "Telling stories at a dinner party with new friends — everyone shares their most unexpected travel experience.",
+    "aiRole": "Lucy, an enthusiastic host who loves stories, reacts with surprise, and asks 'and then what happened?'",
+    "userRole": "A guest sharing a dramatic travel story.",
+    "goal": "Tell an engaging story with suspense, using narrative tenses and time markers."
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "id": 25,
+  "title": "Polite requests and complaints",
+  "skill": "Softening requests",
+  "hook": "Pedidos diretos ('Send me the file') soam grosseiros em inglês. Saber suavizar pedidos e reclamações é essencial para e-mails e atendimento.",
+  "intro": "English uses distance — past tense, continuous forms and conditionals — to make requests more polite. 'I was wondering if you could…' is more polite than 'Can you…?' because the past tense creates distance.\n\nFor complaints, phrases like 'It seems there's been a mix-up' avoid direct blame while making the problem clear.",
+  "points": [
+    {
+      "expression": "I was wondering if you could…",
+      "meaning": "a very polite request",
+      "example": "I was wondering if you could send me the slides.",
+      "detect": [
+        "i was wondering if",
+        "was wondering if",
+        "i was wondering whether"
+      ]
+    },
+    {
+      "expression": "Would you mind + -ing?",
+      "meaning": "polite request",
+      "example": "Would you mind closing the window?",
+      "detect": [
+        "would you mind",
+        "do you mind"
+      ]
+    },
+    {
+      "expression": "I'm afraid…",
+      "meaning": "softens bad news or a complaint",
+      "example": "I'm afraid there's a problem with my order.",
+      "detect": [
+        "i'm afraid",
+        "i am afraid"
+      ]
+    },
+    {
+      "expression": "It seems there's been a mix-up",
+      "meaning": "points out an error without blaming",
+      "example": "It seems there's been a mix-up with my booking.",
+      "detect": [
+        "mix-up",
+        "mix up",
+        "misunderstanding"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which request is the MOST polite?",
+      "options": [
+        "You need to help me.",
+        "I was wondering if you could help me with this.",
+        "Can you help me or not?",
+        "Help me with this."
+      ],
+      "answer": 1,
+      "explanation": "Past continuous creates distance and politeness."
+    },
+    {
+      "question": "\"Would you mind ___ the door?\"",
+      "options": [
+        "closing",
+        "closed",
+        "close",
+        "to close"
+      ],
+      "answer": 0,
+      "explanation": "'Would you mind' + -ing."
+    },
+    {
+      "question": "\"___, but your flight has been cancelled.\"",
+      "options": [
+        "I'm fear",
+        "I afraid",
+        "I'm scared",
+        "I'm afraid"
+      ],
+      "answer": 3,
+      "explanation": "'I'm afraid' softens bad news."
+    },
+    {
+      "question": "Which complaint avoids direct blame?",
+      "options": [
+        "You sent me the wrong thing again!",
+        "Who made this stupid mistake?",
+        "It seems there's been a mix-up with my order.",
+        "Your company is useless."
+      ],
+      "answer": 2,
+      "explanation": "It describes the problem without accusing anyone."
+    },
+    {
+      "question": "\"Would you mind if I ___ a bit earlier today?\"",
+      "options": [
+        "leaving",
+        "left",
+        "will leave",
+        "leave"
+      ],
+      "answer": 1,
+      "explanation": "'Would you mind if I + past simple' for a polite permission request."
+    }
+  ],
+  "writing": {
+    "prompt": "You stayed at a hotel where several things went wrong (wrong room, noise, a charge on your bill). Write a polite but firm email of complaint asking for a solution.",
+    "minWords": 130
+  },
+  "speaking": {
+    "scenario": "At a hotel reception: your room is not the one you booked, the air conditioning doesn't work, and you've been charged twice.",
+    "aiRole": "Mark, a receptionist who is polite but initially says nothing can be done because the hotel is full.",
+    "userRole": "A guest who is upset but wants to stay polite and get results.",
+    "goal": "Make polite but firm requests and complaints until you get a fair solution."
+  }
+}

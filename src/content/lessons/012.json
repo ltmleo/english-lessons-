@@ -1,0 +1,117 @@
+{
+  "id": 12,
+  "title": "Past modals of deduction",
+  "skill": "Must have, can't have, might have",
+  "hook": "'Ele deve ter esquecido' = 'He must have forgotten'. Fazer deduções sobre o passado é essencial para contar histórias e analisar problemas.",
+  "intro": "When we make logical guesses about the past, we use a modal + have + past participle. Certainty level matters: 'must have' (I'm almost sure it happened), 'might/could have' (it's possible), 'can't/couldn't have' (I'm almost sure it didn't happen).\n\nDon't confuse deduction with criticism: 'should have' means it was the right thing to do, but it didn't happen.",
+  "points": [
+    {
+      "expression": "must have + past participle",
+      "meaning": "almost certain it happened",
+      "example": "The office is dark — they must have gone home.",
+      "detect": [
+        "must have",
+        "must've"
+      ]
+    },
+    {
+      "expression": "can't have / couldn't have",
+      "meaning": "almost certain it did NOT happen",
+      "example": "She can't have seen the email — she was on a flight.",
+      "detect": [
+        "can't have",
+        "cannot have",
+        "couldn't have"
+      ]
+    },
+    {
+      "expression": "might have / may have / could have",
+      "meaning": "it's possible it happened",
+      "example": "He might have missed the bus.",
+      "detect": [
+        "might have",
+        "may have",
+        "could have",
+        "might've",
+        "could've"
+      ]
+    },
+    {
+      "expression": "should have",
+      "meaning": "it was the right thing, but it didn't happen",
+      "example": "We should have backed up the files.",
+      "detect": [
+        "should have",
+        "should've",
+        "shouldn't have"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "\"The ground is wet. It ___ last night.\"",
+      "options": [
+        "must have rained",
+        "must rain",
+        "should rain",
+        "can't have rained"
+      ],
+      "answer": 0,
+      "explanation": "Strong evidence → 'must have' + past participle."
+    },
+    {
+      "question": "\"He ___ the report — he only got the file this morning and it's 200 pages.\"",
+      "options": [
+        "should have finished",
+        "can't finish",
+        "must have finished",
+        "can't have finished"
+      ],
+      "answer": 3,
+      "explanation": "Logical impossibility in the past → 'can't have'."
+    },
+    {
+      "question": "\"I'm not sure where my keys are. I ___ them at the restaurant.\"",
+      "options": [
+        "must leave",
+        "should have leave",
+        "might have left",
+        "can't have left"
+      ],
+      "answer": 2,
+      "explanation": "Possibility → 'might have'."
+    },
+    {
+      "question": "\"You ___ me you were coming! I would have cooked something.\"",
+      "options": [
+        "can't have told",
+        "should have told",
+        "might have told",
+        "must have told"
+      ],
+      "answer": 1,
+      "explanation": "'Should have' expresses criticism or regret about what didn't happen."
+    },
+    {
+      "question": "Which sentence is INCORRECT?",
+      "options": [
+        "She must have went home.",
+        "She must have gone home.",
+        "She can't have gone home.",
+        "She might have gone home."
+      ],
+      "answer": 0,
+      "explanation": "Use the past participle after 'have': gone, not went."
+    }
+  ],
+  "writing": {
+    "prompt": "Write a short mystery: you arrive home and find something strange (the door open, a note, missing objects). Describe the scene and deduce what must, might or can't have happened.",
+    "minWords": 130
+  },
+  "speaking": {
+    "scenario": "Two detectives investigate a strange event in a corporate office: the CEO's laptop disappeared overnight, but the doors were locked.",
+    "aiRole": "Detective Morgan, your sharp, sceptical partner who examines clues and challenges your theories with counter-evidence.",
+    "userRole": "A detective presenting deductions.",
+    "goal": "Solve the case by making deductions about the past with must have, can't have, might have and should have."
+  }
+}

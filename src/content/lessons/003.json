@@ -1,0 +1,119 @@
+{
+  "id": 3,
+  "title": "Mixed conditionals",
+  "skill": "Conditionals: mixing past and present",
+  "hook": "Brasileiros dominam o 'if' básico, mas travam ao misturar tempos: 'Se eu tivesse aceitado aquele emprego, hoje eu moraria em Londres'. Hoje você resolve isso.",
+  "intro": "Mixed conditionals connect different times. The most common type links a past condition to a present result: \"If I had studied medicine, I would be a doctor now.\"\n\nThe reverse links a present (permanent) condition to a past result: \"If I weren't so shy, I would have spoken at the meeting yesterday.\"",
+  "points": [
+    {
+      "expression": "If + had + past participle, … would + verb (now)",
+      "meaning": "past cause, present consequence",
+      "example": "If I had taken that job, I would be living in London now.",
+      "detect": [
+        "if i had",
+        "if we had",
+        "if she had",
+        "if he had",
+        "if they had",
+        "if you had",
+        "would be"
+      ]
+    },
+    {
+      "expression": "If + past simple, … would have + past participle",
+      "meaning": "present trait, past consequence",
+      "example": "If I weren't so impatient, I would have waited for the results.",
+      "detect": [
+        "would have"
+      ]
+    },
+    {
+      "expression": "Had I known…",
+      "meaning": "formal inverted 'if I had known'",
+      "example": "Had I known about the traffic, I would have left earlier.",
+      "detect": [
+        "had i known",
+        "had i realised",
+        "had i realized",
+        "had we known"
+      ]
+    },
+    {
+      "expression": "But for… / If it hadn't been for…",
+      "meaning": "without this thing, the result would be different",
+      "example": "If it hadn't been for my teacher, I wouldn't be fluent today.",
+      "detect": [
+        "if it hadn't been for",
+        "but for",
+        "if it weren't for"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "\"If I ___ to Canada in 2015, I would speak French now.\"",
+      "options": [
+        "moved",
+        "would move",
+        "have moved",
+        "had moved"
+      ],
+      "answer": 3,
+      "explanation": "Past condition (had moved) → present result (would speak)."
+    },
+    {
+      "question": "\"If she weren't so organised, she ___ the deadline last week.\"",
+      "options": [
+        "would miss",
+        "will miss",
+        "would have missed",
+        "had missed"
+      ],
+      "answer": 2,
+      "explanation": "Present trait (weren't organised) → past result (would have missed)."
+    },
+    {
+      "question": "Which is the formal inverted version of 'If I had known'?",
+      "options": [
+        "Did I know",
+        "Had I known",
+        "Have I known",
+        "Would I have known"
+      ],
+      "answer": 1,
+      "explanation": "'Had I known…' replaces 'If I had known…' in formal style."
+    },
+    {
+      "question": "\"___ my mentor, I wouldn't be working in tech today.\"",
+      "options": [
+        "If it hadn't been for",
+        "Unless",
+        "Without that",
+        "If it wasn't for to"
+      ],
+      "answer": 0,
+      "explanation": "'If it hadn't been for X' = without X (in the past), with a present consequence."
+    },
+    {
+      "question": "Which sentence is a correct mixed conditional?",
+      "options": [
+        "If I saved money, I could have travelled now.",
+        "If I have saved money, I would travel now.",
+        "If I would have saved money, I could travel now.",
+        "If I had saved money, I could travel now."
+      ],
+      "answer": 3,
+      "explanation": "Never use 'would' in the if-clause. Past perfect + could/would + base verb."
+    }
+  ],
+  "writing": {
+    "prompt": "Write about a decision in your past that shaped who you are today. What would be different now if you had chosen otherwise? Use mixed conditionals.",
+    "minWords": 130
+  },
+  "speaking": {
+    "scenario": "A late-night conversation with an old university friend you haven't seen in ten years. You both reflect on life choices.",
+    "aiRole": "Sam, a nostalgic and curious friend who keeps asking 'what if' questions about your past decisions and shares their own regrets.",
+    "userRole": "Yourself, reflecting honestly on your life path.",
+    "goal": "Talk about turning points in your life and their present consequences, using mixed conditionals."
+  }
+}

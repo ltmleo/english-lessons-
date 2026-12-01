@@ -1,0 +1,115 @@
+{
+  "id": 14,
+  "title": "Negotiation language",
+  "skill": "Negotiating",
+  "hook": "Negociar em inglês — salário, prazos, preço — exige expressões específicas. Quem conhece essas frases consegue firmeza sem parecer agressivo.",
+  "intro": "Good negotiators in English use conditional language to make offers flexible (\"If you could…, we would…\") and clear signals for limits (\"That's a deal-breaker for us\").\n\nThe goal is to sound cooperative while protecting your interests. Today's expressions help you propose, probe and set boundaries.",
+  "points": [
+    {
+      "expression": "meet (somebody) halfway",
+      "meaning": "compromise",
+      "example": "If you can meet us halfway on the price, we can sign today.",
+      "detect": [
+        "meet us halfway",
+        "meet you halfway",
+        "meet halfway",
+        "meet me halfway",
+        "meet them halfway"
+      ]
+    },
+    {
+      "expression": "What would it take to…?",
+      "meaning": "asks what conditions they need",
+      "example": "What would it take to close this deal by Friday?",
+      "detect": [
+        "what would it take"
+      ]
+    },
+    {
+      "expression": "I'm prepared to…",
+      "meaning": "signals a concession",
+      "example": "I'm prepared to extend the deadline if you reduce the scope.",
+      "detect": [
+        "prepared to",
+        "willing to"
+      ]
+    },
+    {
+      "expression": "a deal-breaker",
+      "meaning": "a condition that would stop the agreement",
+      "example": "Working weekends is a deal-breaker for me.",
+      "detect": [
+        "deal-breaker",
+        "deal breaker",
+        "dealbreaker"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "\"We want 20% off, you offered 10%. Let's ___ at 15%.\"",
+      "options": [
+        "split in half way",
+        "go to middle",
+        "meet halfway",
+        "meet in half"
+      ],
+      "answer": 2,
+      "explanation": "'Meet halfway' = compromise in the middle."
+    },
+    {
+      "question": "Which question best explores the other side's conditions?",
+      "options": [
+        "Why are you so difficult?",
+        "What would it take to get this approved?",
+        "Is that your final answer?",
+        "Can't you just say yes?"
+      ],
+      "answer": 1,
+      "explanation": "'What would it take…?' invites them to state their conditions."
+    },
+    {
+      "question": "\"A salary below 10k is a ___ for me.\"",
+      "options": [
+        "deal-breaker",
+        "break-deal",
+        "deal-maker",
+        "deal-stopper point"
+      ],
+      "answer": 0,
+      "explanation": "'Deal-breaker' = a condition that would end the negotiation."
+    },
+    {
+      "question": "Which offer sounds most flexible and professional?",
+      "options": [
+        "Lower the price or we leave.",
+        "You must give us a discount.",
+        "We want it cheaper.",
+        "If you could commit to two years, we'd be prepared to lower the price."
+      ],
+      "answer": 3,
+      "explanation": "Conditional offers keep the negotiation cooperative."
+    },
+    {
+      "question": "\"I'm ___ to work on Saturdays if I can leave earlier on Fridays.\"",
+      "options": [
+        "prepare",
+        "prepared for",
+        "prepared",
+        "preparing"
+      ],
+      "answer": 2,
+      "explanation": "'I'm prepared to + verb' signals a conditional concession."
+    }
+  ],
+  "writing": {
+    "prompt": "You've received a job offer, but the salary is lower than you hoped and they want you to start in one week. Write an email negotiating better conditions.",
+    "minWords": 140
+  },
+  "speaking": {
+    "scenario": "A salary negotiation: you've been offered a job, but the package isn't good enough.",
+    "aiRole": "Tom, an HR manager with a limited budget who is friendly but firm and uses common tactics like 'that's the best I can do'.",
+    "userRole": "A candidate who really wants the job but needs better conditions.",
+    "goal": "Negotiate a better package by proposing compromises, exploring their conditions and stating your limits."
+  }
+}

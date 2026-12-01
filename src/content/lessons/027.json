@@ -1,0 +1,111 @@
+{
+  "id": 27,
+  "title": "Expressing opinions with nuance",
+  "skill": "C1 opinion language",
+  "hook": "'I think' é útil, mas repetido 10 vezes empobrece sua fala. Hoje você ganha alternativas sofisticadas para opinar com nuance.",
+  "intro": "Varying how you introduce opinions makes you sound more articulate and allows you to signal different degrees of conviction. 'I'm inclined to think' is tentative; 'As far as I'm concerned' is firm and personal; 'It strikes me that' presents an observation.\n\n'I'd be lying if I said…' is a great way to admit something honestly.",
+  "points": [
+    {
+      "expression": "As far as I'm concerned,…",
+      "meaning": "firm personal opinion",
+      "example": "As far as I'm concerned, education should be free.",
+      "detect": [
+        "as far as i'm concerned",
+        "as far as i am concerned"
+      ]
+    },
+    {
+      "expression": "I'm inclined to think…",
+      "meaning": "tentative opinion",
+      "example": "I'm inclined to think the plan will work.",
+      "detect": [
+        "inclined to"
+      ]
+    },
+    {
+      "expression": "It strikes me that…",
+      "meaning": "an observation or realisation",
+      "example": "It strikes me that we're all saying the same thing.",
+      "detect": [
+        "strikes me",
+        "struck me"
+      ]
+    },
+    {
+      "expression": "I'd be lying if I said…",
+      "meaning": "honest admission",
+      "example": "I'd be lying if I said I wasn't nervous.",
+      "detect": [
+        "i'd be lying if",
+        "i would be lying if"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which phrase introduces a TENTATIVE opinion?",
+      "options": [
+        "I'm absolutely certain…",
+        "There's no doubt that…",
+        "As far as I'm concerned…",
+        "I'm inclined to think…"
+      ],
+      "answer": 3,
+      "explanation": "'Inclined to think' shows you lean towards a view, without certainty."
+    },
+    {
+      "question": "\"It ___ me that nobody has asked the customers.\"",
+      "options": [
+        "kicks",
+        "hits",
+        "strikes",
+        "beats"
+      ],
+      "answer": 2,
+      "explanation": "'It strikes me that…' = I notice/realise that…"
+    },
+    {
+      "question": "\"I'd be lying if I ___ I wasn't disappointed.\"",
+      "options": [
+        "had said to",
+        "said",
+        "would say",
+        "say"
+      ],
+      "answer": 1,
+      "explanation": "Second conditional structure: 'if I said'."
+    },
+    {
+      "question": "\"As far as I'm ___, the decision was right.\"",
+      "options": [
+        "concerned",
+        "concerning",
+        "considered",
+        "concern"
+      ],
+      "answer": 0,
+      "explanation": "The fixed phrase is 'As far as I'm concerned'."
+    },
+    {
+      "question": "Why use varied opinion phrases instead of always 'I think'?",
+      "options": [
+        "To avoid giving opinions",
+        "Because 'I think' is grammatically wrong",
+        "Because natives never say 'I think'",
+        "To show different degrees of conviction and sound more articulate"
+      ],
+      "answer": 3,
+      "explanation": "Variety signals nuance and fluency; 'I think' is fine, just not every time."
+    }
+  ],
+  "writing": {
+    "prompt": "Write an opinion piece answering: 'Should social media be banned for children under 16?' Show nuance and vary how you express opinions.",
+    "minWords": 150
+  },
+  "speaking": {
+    "scenario": "A university seminar debate on a controversial topic: 'Should social media be banned for teenagers?'",
+    "aiRole": "Dr. Evans, a Socratic professor who asks for your opinion, then asks you to defend it, consider the other side and refine your view.",
+    "userRole": "A student with opinions on the topic.",
+    "goal": "Express nuanced opinions with varied phrases and adjust your view under questioning."
+  }
+}

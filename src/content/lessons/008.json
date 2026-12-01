@@ -1,0 +1,115 @@
+{
+  "id": 8,
+  "title": "Wishes and regrets",
+  "skill": "Wish, if only, I'd rather",
+  "hook": "'I wish I knew' ou 'I wish I had known'? A diferença entre desejo presente e arrependimento passado é sutil e cai em todo exame de proficiência.",
+  "intro": "'Wish' moves the verb one step back in time. For present wishes, use the past: \"I wish I had more time.\" For past regrets, use the past perfect: \"I wish I had studied harder.\" For annoying habits of others, use 'would': \"I wish he would stop interrupting.\"\n\n'If only' works the same way but is more emotional. 'I'd rather you + past' politely expresses a preference about someone else's behaviour.",
+  "points": [
+    {
+      "expression": "I wish + past simple",
+      "meaning": "a present situation you'd like to be different",
+      "example": "I wish I lived closer to the beach.",
+      "detect": [
+        "i wish i",
+        "i wish we",
+        "i wish it"
+      ]
+    },
+    {
+      "expression": "I wish + past perfect",
+      "meaning": "a regret about the past",
+      "example": "I wish I had learnt English as a child.",
+      "detect": [
+        "wish i had",
+        "wish i'd",
+        "wish we had",
+        "wish we'd"
+      ]
+    },
+    {
+      "expression": "If only…",
+      "meaning": "a stronger, more emotional wish",
+      "example": "If only I had listened to my mother!",
+      "detect": [
+        "if only"
+      ]
+    },
+    {
+      "expression": "I'd rather you + past",
+      "meaning": "your preference about someone else's action",
+      "example": "I'd rather you didn't tell anyone yet.",
+      "detect": [
+        "i'd rather you",
+        "i would rather you",
+        "i'd rather we"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "\"I wish I ___ how to play the guitar.\" (I don't know now)",
+      "options": [
+        "knew",
+        "know",
+        "had known",
+        "would know"
+      ],
+      "answer": 0,
+      "explanation": "Present wish → past simple: 'I wish I knew'."
+    },
+    {
+      "question": "\"I wish I ___ that email. It caused so many problems.\"",
+      "options": [
+        "wouldn't send",
+        "don't send",
+        "didn't send",
+        "hadn't sent"
+      ],
+      "answer": 3,
+      "explanation": "Past regret → past perfect: 'hadn't sent'."
+    },
+    {
+      "question": "\"I wish my neighbour ___ so much noise at night.\" (annoying habit)",
+      "options": [
+        "hadn't made",
+        "doesn't make",
+        "wouldn't make",
+        "won't make"
+      ],
+      "answer": 2,
+      "explanation": "'Wish + would' is used to complain about other people's habits."
+    },
+    {
+      "question": "\"I'd rather you ___ your phone during dinner.\"",
+      "options": [
+        "not use",
+        "didn't use",
+        "wouldn't to use",
+        "don't use"
+      ],
+      "answer": 1,
+      "explanation": "'I'd rather + another subject' takes the past simple."
+    },
+    {
+      "question": "Which sentence is INCORRECT?",
+      "options": [
+        "I wish I would be taller.",
+        "If only I had more money!",
+        "If only we had left earlier.",
+        "I wish it weren't raining."
+      ],
+      "answer": 0,
+      "explanation": "We don't use 'wish + would' about ourselves or states. Correct: 'I wish I were taller.'"
+    }
+  ],
+  "writing": {
+    "prompt": "Write a letter to your younger self (at 18). Talk about things you wish were different now, regrets you have, and advice for the future.",
+    "minWords": 130
+  },
+  "speaking": {
+    "scenario": "A heartfelt conversation with a life coach during a first session about personal goals.",
+    "aiRole": "Maya, a warm but challenging life coach who asks about what you'd change in your life, what you regret, and what you'd prefer others did differently.",
+    "userRole": "Yourself, reflecting on your life and goals.",
+    "goal": "Express present wishes, past regrets and preferences naturally, using wish, if only and I'd rather."
+  }
+}

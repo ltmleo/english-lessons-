@@ -1,0 +1,125 @@
+{
+  "id": 16,
+  "title": "Emphasis and intensifiers",
+  "skill": "Adding emphasis",
+  "hook": "Em inglês, você pode enfatizar uma frase com 'do/does/did': 'I DO care!'. Junto com intensificadores certos, isso transmite convicção e emoção.",
+  "intro": "Emphatic 'do' adds strength to an affirmative statement, often to contradict or reassure: \"I did send the email — check your spam.\" In speech, the auxiliary is stressed.\n\nIntensifiers must match the adjective type: 'very' goes with gradable adjectives (very good), while 'absolutely' or 'utterly' go with extreme ones (absolutely amazing).",
+  "points": [
+    {
+      "expression": "emphatic do/does/did",
+      "meaning": "adds emphasis or contradicts",
+      "example": "I do understand your concerns, I really do.",
+      "detect": [
+        "do understand",
+        "did send",
+        "do think",
+        "do care",
+        "do appreciate",
+        "do believe",
+        "do want",
+        "did try",
+        "do agree",
+        "do hope",
+        "do know",
+        "did tell",
+        "do love",
+        "did enjoy",
+        "does matter",
+        "did listen",
+        "do listen"
+      ]
+    },
+    {
+      "expression": "by far",
+      "meaning": "intensifies superlatives",
+      "example": "This is by far the best course I've taken.",
+      "detect": [
+        "by far"
+      ]
+    },
+    {
+      "expression": "utterly / absolutely + extreme adjective",
+      "meaning": "intensifies extreme adjectives",
+      "example": "The view was absolutely breathtaking.",
+      "detect": [
+        "utterly",
+        "absolutely"
+      ]
+    },
+    {
+      "expression": "whatsoever",
+      "meaning": "intensifies negatives (at all)",
+      "example": "I have no doubt whatsoever.",
+      "detect": [
+        "whatsoever"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "\"You never listen to me!\" — \"That's not true. I ___ listen to you!\"",
+      "options": [
+        "do",
+        "make",
+        "does",
+        "am"
+      ],
+      "answer": 0,
+      "explanation": "Emphatic 'do' contradicts the accusation."
+    },
+    {
+      "question": "Which combination is WRONG?",
+      "options": [
+        "absolutely exhausted",
+        "completely exhausted",
+        "utterly exhausted",
+        "very exhausted"
+      ],
+      "answer": 3,
+      "explanation": "'Exhausted' is an extreme adjective; 'very' doesn't fit."
+    },
+    {
+      "question": "\"She's ___ the most talented singer in the competition.\"",
+      "options": [
+        "far by",
+        "by much",
+        "by far",
+        "very far"
+      ],
+      "answer": 2,
+      "explanation": "'By far' intensifies superlatives."
+    },
+    {
+      "question": "\"There's no evidence ___ that he was involved.\"",
+      "options": [
+        "at all of",
+        "whatsoever",
+        "whatever",
+        "anyhow"
+      ],
+      "answer": 1,
+      "explanation": "'Whatsoever' intensifies a negative: no evidence at all."
+    },
+    {
+      "question": "\"I ___ send you the file yesterday — check your inbox.\"",
+      "options": [
+        "did",
+        "had did",
+        "was",
+        "do"
+      ],
+      "answer": 0,
+      "explanation": "Emphatic past: 'I did send' (not 'I did sent')."
+    }
+  ],
+  "writing": {
+    "prompt": "Write a passionate review (of a book, film, restaurant or place) that you either loved or hated. Use emphasis and intensifiers to express strong feelings.",
+    "minWords": 120
+  },
+  "speaking": {
+    "scenario": "A heated but friendly debate with a friend about the best and worst films, series or music of the last decade.",
+    "aiRole": "Alex, an opinionated friend who disagrees with your taste and accuses you of exaggerating.",
+    "userRole": "A passionate fan defending your favourites.",
+    "goal": "Express strong opinions and contradict claims using emphatic do, by far, absolutely and whatsoever."
+  }
+}

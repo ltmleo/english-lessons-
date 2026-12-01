@@ -1,0 +1,112 @@
+{
+  "id": 1,
+  "title": "Hedging: sound confident without overcommitting",
+  "skill": "Hedging language",
+  "hook": "Nativos raramente afirmam algo de forma absoluta. Saber 'suavizar' uma opinião faz você soar maduro e profissional — e não inseguro.",
+  "intro": "Hedging means softening a claim so that it is harder to attack. In meetings, reports and debates, absolute statements (\"This is wrong\") sound naive or aggressive, while hedged ones (\"This would seem to be a mistake\") sound considered.\n\nThe key is balance: hedge the claim, not your whole personality. One well-placed hedge per idea is enough.",
+  "points": [
+    {
+      "expression": "It would seem that…",
+      "meaning": "a cautious way to present a conclusion",
+      "example": "It would seem that the delay was caused by a supplier issue.",
+      "detect": [
+        "it would seem",
+        "would seem to"
+      ]
+    },
+    {
+      "expression": "arguably",
+      "meaning": "you believe it, but admit it can be debated",
+      "example": "She is arguably the best engineer on the team.",
+      "detect": [
+        "arguably"
+      ]
+    },
+    {
+      "expression": "to some extent",
+      "meaning": "partially true, not completely",
+      "example": "I agree with you to some extent.",
+      "detect": [
+        "to some extent",
+        "to a certain extent"
+      ]
+    },
+    {
+      "expression": "tend to",
+      "meaning": "describes a general pattern, not a rule",
+      "example": "Remote teams tend to communicate more in writing.",
+      "detect": [
+        "tend to",
+        "tends to",
+        "tended to"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which sentence sounds the MOST appropriately hedged in a report?",
+      "options": [
+        "Everyone knows the strategy failed.",
+        "It would seem that our strategy underperformed.",
+        "Our strategy was a disaster, obviously.",
+        "The data proves our strategy failed."
+      ],
+      "answer": 1,
+      "explanation": "\"It would seem that\" presents a conclusion cautiously, which suits formal reports."
+    },
+    {
+      "question": "\"I agree with you ___ extent, but costs are still a concern.\"",
+      "options": [
+        "to some",
+        "for some",
+        "in some",
+        "at some"
+      ],
+      "answer": 0,
+      "explanation": "The fixed expression is \"to some extent\"."
+    },
+    {
+      "question": "Where does 'arguably' sit most naturally?",
+      "options": [
+        "It arguably is decision most important.",
+        "It is the most important arguably decision.",
+        "Arguably it is, the most important decision.",
+        "It is arguably the most important decision we'll make this year."
+      ],
+      "answer": 3,
+      "explanation": "'Arguably' usually goes right before the claim it softens: \"arguably the most important…\"."
+    },
+    {
+      "question": "\"Brazilians ___ greet each other with a kiss on the cheek.\" (general pattern)",
+      "options": [
+        "are tending",
+        "tend",
+        "tend to",
+        "are tend to"
+      ],
+      "answer": 2,
+      "explanation": "\"Tend to + base verb\" describes habits and general patterns."
+    },
+    {
+      "question": "Which is OVER-hedged and sounds insecure?",
+      "options": [
+        "This would seem to be an issue.",
+        "This might perhaps possibly be a slight issue, maybe.",
+        "This is arguably an issue.",
+        "This could be an issue."
+      ],
+      "answer": 1,
+      "explanation": "Stacking hedges (might + perhaps + possibly + maybe) destroys your credibility. One hedge is enough."
+    }
+  ],
+  "writing": {
+    "prompt": "Your company is considering a four-day work week. Write a short memo to your manager giving your view. Use hedging so your opinion sounds considered rather than absolute.",
+    "minWords": 120
+  },
+  "speaking": {
+    "scenario": "A project post-mortem meeting: last quarter's product launch missed its targets and the team is discussing why.",
+    "aiRole": "Dana, a sharp and slightly impatient Head of Product who wants clear answers but punishes overconfident claims with tough follow-up questions.",
+    "userRole": "A team lead who has to explain what went wrong without blaming anyone unfairly.",
+    "goal": "Explain your view of the causes, defend it under pressure, and propose next steps — while hedging appropriately."
+  }
+}

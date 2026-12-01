@@ -1,0 +1,124 @@
+{
+  "id": 9,
+  "title": "Collocations: make, do, take, have",
+  "skill": "Verb + noun collocations",
+  "hook": "'Make a question' e 'take a decision' (no inglês americano) denunciam o falante estrangeiro. Collocations corretas são o que separa o B2 do C1.",
+  "intro": "Collocations are word combinations that native speakers use instinctively. There's often no logical rule — you just say 'make a decision' but 'do research', 'take something into account' but 'have a say'.\n\nLearning collocations in chunks, not individual words, is one of the fastest ways to sound natural.",
+  "points": [
+    {
+      "expression": "make a decision / make progress",
+      "meaning": "decide / advance",
+      "example": "We made a lot of progress this week.",
+      "detect": [
+        "make a decision",
+        "made a decision",
+        "making a decision",
+        "make progress",
+        "made progress",
+        "made a lot of progress",
+        "making progress"
+      ]
+    },
+    {
+      "expression": "do research / do business",
+      "meaning": "investigate / trade",
+      "example": "I did some research before the meeting.",
+      "detect": [
+        "do research",
+        "did research",
+        "did some research",
+        "doing research",
+        "do business",
+        "doing business",
+        "do some research"
+      ]
+    },
+    {
+      "expression": "take into account",
+      "meaning": "consider",
+      "example": "You have to take inflation into account.",
+      "detect": [
+        "take into account",
+        "into account"
+      ]
+    },
+    {
+      "expression": "have a say (in)",
+      "meaning": "have the right to influence a decision",
+      "example": "Employees should have a say in company policy.",
+      "detect": [
+        "have a say",
+        "had a say",
+        "having a say",
+        "has a say"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "\"Can I ___ a question?\"",
+      "options": [
+        "do",
+        "ask",
+        "make",
+        "take"
+      ],
+      "answer": 1,
+      "explanation": "We 'ask' a question. 'Make a question' is a typical Brazilian error."
+    },
+    {
+      "question": "\"She ___ a lot of research on climate change.\"",
+      "options": [
+        "did",
+        "made",
+        "had",
+        "took"
+      ],
+      "answer": 0,
+      "explanation": "'Do research' is the correct collocation."
+    },
+    {
+      "question": "\"We need to ___ the costs into account.\"",
+      "options": [
+        "make",
+        "have",
+        "put",
+        "take"
+      ],
+      "answer": 3,
+      "explanation": "'Take something into account' = consider it."
+    },
+    {
+      "question": "\"The residents want to ___ in how the park is designed.\"",
+      "options": [
+        "do a say",
+        "take a talk",
+        "have a say",
+        "make a voice"
+      ],
+      "answer": 2,
+      "explanation": "'Have a say' = have the right to influence."
+    },
+    {
+      "question": "Which collocation is WRONG?",
+      "options": [
+        "make a mistake",
+        "make homework",
+        "do your best",
+        "take a break"
+      ],
+      "answer": 1,
+      "explanation": "We 'do homework', not 'make homework'."
+    }
+  ],
+  "writing": {
+    "prompt": "Write a paragraph about a big decision your city, school or company made recently. How was it made? Who had a say? What was taken into account? Use today's collocations.",
+    "minWords": 120
+  },
+  "speaking": {
+    "scenario": "A town hall meeting about building a new metro line through your neighbourhood.",
+    "aiRole": "Councillor Brooks, a local politician who presents the plan, answers questions and sometimes avoids giving direct answers.",
+    "userRole": "A resident with opinions about the project.",
+    "goal": "Question the decision process and express your view using natural collocations with make, do, take and have."
+  }
+}

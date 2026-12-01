@@ -1,0 +1,130 @@
+{
+  "id": 23,
+  "title": "Used to, be used to, get used to",
+  "skill": "Habits and adaptation",
+  "hook": "'I used to live' x 'I'm used to living' x 'I got used to living'. Três estruturas parecidas, três sentidos diferentes — confusão clássica até no avançado.",
+  "intro": "'Used to + verb' describes past habits or states that are no longer true. 'Be used to + -ing/noun' means something is familiar, not strange. 'Get used to + -ing/noun' describes the process of becoming familiar.\n\n'Would' can also describe repeated past actions — but not states. \"I would live in Rio\" is wrong; \"I used to live in Rio\" is right.",
+  "points": [
+    {
+      "expression": "used to + verb",
+      "meaning": "past habit or state, no longer true",
+      "example": "I used to play football every weekend.",
+      "detect": [
+        "used to play",
+        "used to live",
+        "used to be",
+        "used to work",
+        "used to have",
+        "used to go",
+        "used to think",
+        "didn't use to"
+      ]
+    },
+    {
+      "expression": "be used to + -ing",
+      "meaning": "something is familiar",
+      "example": "I'm used to working late.",
+      "detect": [
+        "i'm used to",
+        "i am used to",
+        "was used to",
+        "wasn't used to",
+        "is used to",
+        "are used to",
+        "not used to"
+      ]
+    },
+    {
+      "expression": "get used to + -ing",
+      "meaning": "the process of becoming familiar",
+      "example": "It took me months to get used to driving on the left.",
+      "detect": [
+        "get used to",
+        "got used to",
+        "getting used to",
+        "gotten used to"
+      ]
+    },
+    {
+      "expression": "would (past habits)",
+      "meaning": "repeated past actions (not states)",
+      "example": "Every summer, we would visit my grandparents.",
+      "detect": [
+        "we would",
+        "i would",
+        "he would",
+        "she would",
+        "they would",
+        "we'd",
+        "i'd always"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "\"I ___ in a small town, but now I live in São Paulo.\"",
+      "options": [
+        "am used to living",
+        "would live",
+        "got used to live",
+        "used to live"
+      ],
+      "answer": 3,
+      "explanation": "A past state no longer true → 'used to live'. 'Would' doesn't work with states."
+    },
+    {
+      "question": "\"After two years in London, I'm ___ the weather.\"",
+      "options": [
+        "used",
+        "use to",
+        "used to",
+        "using to"
+      ],
+      "answer": 2,
+      "explanation": "'Be used to + noun' = it's familiar now."
+    },
+    {
+      "question": "\"It was hard to ___ waking up at 5 a.m.\"",
+      "options": [
+        "be use to",
+        "get used to",
+        "get use",
+        "used to"
+      ],
+      "answer": 1,
+      "explanation": "'Get used to + -ing' = the process of adapting."
+    },
+    {
+      "question": "Which sentence is INCORRECT?",
+      "options": [
+        "I would have long hair when I was a teenager.",
+        "We would go fishing every Sunday.",
+        "I'm used to the noise.",
+        "I used to have long hair."
+      ],
+      "answer": 0,
+      "explanation": "'Would' can't describe past states like 'have long hair'."
+    },
+    {
+      "question": "\"Did you ___ smoke?\"",
+      "options": [
+        "used to",
+        "using to",
+        "be used to",
+        "use to"
+      ],
+      "answer": 3,
+      "explanation": "In questions and negatives with 'did', we write 'use to'."
+    }
+  ],
+  "writing": {
+    "prompt": "Write about a big change in your life (moving city, new job, having kids). How was life before? What was hard to get used to? What are you used to now?",
+    "minWords": 130
+  },
+  "speaking": {
+    "scenario": "A chat with a foreign colleague who just moved to Brazil and is struggling to adapt.",
+    "aiRole": "Hannah, a German colleague who moved to Brazil three weeks ago; she is curious, a bit overwhelmed and asks how you adapted to changes in your own life.",
+    "userRole": "A friendly local colleague sharing experiences and advice.",
+    "goal": "Talk about past habits, adaptation and familiar things using used to, be used to, get used to and would."
+  }
+}

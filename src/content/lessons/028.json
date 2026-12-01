@@ -1,0 +1,127 @@
+{
+  "id": 28,
+  "title": "Ellipsis and substitution",
+  "skill": "Avoiding repetition naturally",
+  "hook": "Nativos evitam repetir: 'I hope so', 'I'm afraid not', 'if so'. Dominar essas substituições deixa sua fala muito mais natural e fluida.",
+  "intro": "Native speakers constantly avoid repetition by replacing whole clauses with 'so' or 'not' (\"Will it rain?\" — \"I hope not.\"), using 'do so' instead of repeating a verb phrase, or using 'one/ones' instead of repeating a noun.\n\nOveruse of repetition is one of the clearest signs of a non-native speaker, even at advanced levels.",
+  "points": [
+    {
+      "expression": "I hope so / I'm afraid not",
+      "meaning": "replaces a whole clause",
+      "example": "Will the meeting be cancelled? — I'm afraid not.",
+      "detect": [
+        "hope so",
+        "hope not",
+        "afraid not",
+        "afraid so",
+        "think so",
+        "don't think so",
+        "suppose so",
+        "guess so"
+      ]
+    },
+    {
+      "expression": "If so, … / If not, …",
+      "meaning": "refers back to a previous condition",
+      "example": "Is the room available? If so, we'll book it.",
+      "detect": [
+        "if so",
+        "if not"
+      ]
+    },
+    {
+      "expression": "do so",
+      "meaning": "replaces a verb phrase (formal)",
+      "example": "You can cancel your subscription, but if you do so, you'll lose your data.",
+      "detect": [
+        "do so",
+        "did so",
+        "doing so",
+        "done so"
+      ]
+    },
+    {
+      "expression": "one / ones",
+      "meaning": "replaces a countable noun",
+      "example": "I don't like this laptop. Can I see the other one?",
+      "detect": [
+        "other one",
+        "ones",
+        "this one",
+        "that one",
+        "the one",
+        "a new one",
+        "bigger one",
+        "smaller one",
+        "cheaper one"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "\"Is Mike coming to the party?\" — \"I think ___.\"",
+      "options": [
+        "so",
+        "it",
+        "that",
+        "yes"
+      ],
+      "answer": 0,
+      "explanation": "'I think so' replaces 'I think he is coming'."
+    },
+    {
+      "question": "\"Will we have to work this weekend?\" — \"I'm afraid ___.\"",
+      "options": [
+        "that",
+        "yes",
+        "it",
+        "so"
+      ],
+      "answer": 3,
+      "explanation": "'I'm afraid so' = unfortunately yes."
+    },
+    {
+      "question": "\"Applicants may submit documents online. Those who ___ will receive a confirmation.\"",
+      "options": [
+        "do it so",
+        "do that so",
+        "do so",
+        "make so"
+      ],
+      "answer": 2,
+      "explanation": "'Do so' replaces 'submit documents online'."
+    },
+    {
+      "question": "\"These shoes are too small. Do you have bigger ___?\"",
+      "options": [
+        "one",
+        "ones",
+        "those ones of",
+        "them"
+      ],
+      "answer": 1,
+      "explanation": "'Ones' replaces the plural noun 'shoes'."
+    },
+    {
+      "question": "\"Is there a vegetarian option? ___, I'll have that.\"",
+      "options": [
+        "If so",
+        "So if",
+        "If yes",
+        "If it"
+      ],
+      "answer": 0,
+      "explanation": "'If so' = if there is a vegetarian option."
+    }
+  ],
+  "writing": {
+    "prompt": "Write a dialogue (at least 10 lines) between two people planning a weekend trip, using ellipsis and substitution so that nothing is repeated unnecessarily.",
+    "minWords": 120
+  },
+  "speaking": {
+    "scenario": "Planning a trip together with a friend: dates, budget, accommodation and activities — lots of yes/no questions and decisions.",
+    "aiRole": "Rachel, a fast-talking friend who asks many quick questions ('Is it expensive? Will it be open? Can we go by train?') and expects natural short answers.",
+    "userRole": "A friend helping to plan the trip.",
+    "goal": "Plan the trip naturally using so/not, if so, do so and one/ones instead of repeating."
+  }
+}

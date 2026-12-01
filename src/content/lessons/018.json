@@ -1,0 +1,116 @@
+{
+  "id": 18,
+  "title": "Reporting verbs",
+  "skill": "Reporting verbs and patterns",
+  "hook": "'He said that…' fica repetitivo. Verbos como 'claim', 'urge' e 'deny' tornam relatos mais precisos — e cada um tem sua estrutura gramatical.",
+  "intro": "Reporting verbs carry meaning beyond 'say': 'claim' suggests doubt, 'acknowledge' suggests admitting something, 'urge' suggests strong advice.\n\nEach verb has its own pattern: claim + to/that, deny + -ing, urge + someone + to, acknowledge + that/-ing. Getting the pattern right is what makes it C1.",
+  "points": [
+    {
+      "expression": "claim (to / that)",
+      "meaning": "say something is true, possibly doubtful",
+      "example": "The company claims that its product is eco-friendly.",
+      "detect": [
+        "claim",
+        "claims",
+        "claimed"
+      ]
+    },
+    {
+      "expression": "deny + -ing",
+      "meaning": "say you didn't do something",
+      "example": "He denied leaking the documents.",
+      "detect": [
+        "deny",
+        "denied",
+        "denies"
+      ]
+    },
+    {
+      "expression": "urge someone to",
+      "meaning": "strongly advise",
+      "example": "Experts urge people to save for retirement.",
+      "detect": [
+        "urge",
+        "urged",
+        "urges"
+      ]
+    },
+    {
+      "expression": "acknowledge (that)",
+      "meaning": "admit or recognise",
+      "example": "The minister acknowledged that mistakes were made.",
+      "detect": [
+        "acknowledge",
+        "acknowledged",
+        "acknowledges"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "\"She denied ___ the money.\"",
+      "options": [
+        "take",
+        "to take",
+        "taking",
+        "that take"
+      ],
+      "answer": 2,
+      "explanation": "'Deny' + -ing."
+    },
+    {
+      "question": "\"The doctor urged ___ more exercise.\"",
+      "options": [
+        "to me do",
+        "me to do",
+        "that I doing",
+        "me doing"
+      ],
+      "answer": 1,
+      "explanation": "'Urge someone to + verb'."
+    },
+    {
+      "question": "\"He ___ to be an expert, but he made basic errors.\"",
+      "options": [
+        "claimed",
+        "denied",
+        "urged",
+        "acknowledged to"
+      ],
+      "answer": 0,
+      "explanation": "'Claim to be' suggests the speaker doubts it."
+    },
+    {
+      "question": "\"The CEO ___ that the strategy had failed.\"",
+      "options": [
+        "urged",
+        "denied to",
+        "claimed of",
+        "acknowledged"
+      ],
+      "answer": 3,
+      "explanation": "'Acknowledge that' = admit."
+    },
+    {
+      "question": "Which reporting sentence is INCORRECT?",
+      "options": [
+        "He denied stealing the car.",
+        "He claimed that he was innocent.",
+        "He denied to steal the car.",
+        "They urged him to confess."
+      ],
+      "answer": 2,
+      "explanation": "'Deny' takes -ing, not 'to'."
+    }
+  ],
+  "writing": {
+    "prompt": "Write a short news report about a recent event (real or invented) involving a controversy. Report what different people said using today's reporting verbs.",
+    "minWords": 140
+  },
+  "speaking": {
+    "scenario": "A TV news interview about a company scandal: the company is accused of hiding environmental damage.",
+    "aiRole": "Anna, a sharp TV journalist who reports what different sources said and asks you to respond to each claim.",
+    "userRole": "A company spokesperson who must respond honestly but carefully.",
+    "goal": "Respond to accusations and report what others have said, using claim, deny, urge and acknowledge."
+  }
+}

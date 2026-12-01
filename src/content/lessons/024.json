@@ -1,0 +1,113 @@
+{
+  "id": 24,
+  "title": "Persuasion and pitching",
+  "skill": "Persuasive language",
+  "hook": "Seja numa entrevista, numa reunião ou num pitch para investidores — saber persuadir em inglês é uma vantagem competitiva enorme.",
+  "intro": "Persuasive English relies on making your listener imagine the benefits, framing the decision as easy and summarising the key point clearly.\n\nPhrases like 'Imagine if…' create a vision; 'The bottom line is…' delivers the conclusion; 'What if we…?' proposes ideas collaboratively.",
+  "points": [
+    {
+      "expression": "Imagine if…",
+      "meaning": "invites the listener to visualise",
+      "example": "Imagine if every employee could work from anywhere.",
+      "detect": [
+        "imagine if",
+        "imagine a",
+        "imagine how",
+        "just imagine"
+      ]
+    },
+    {
+      "expression": "The bottom line is…",
+      "meaning": "the most important point",
+      "example": "The bottom line is, this will save us money.",
+      "detect": [
+        "bottom line"
+      ]
+    },
+    {
+      "expression": "What if we…?",
+      "meaning": "suggests an idea collaboratively",
+      "example": "What if we tested it with a small group first?",
+      "detect": [
+        "what if we",
+        "what if you"
+      ]
+    },
+    {
+      "expression": "It's a no-brainer",
+      "meaning": "an obviously good decision",
+      "example": "With these savings, it's a no-brainer.",
+      "detect": [
+        "no-brainer",
+        "no brainer"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which phrase best summarises your main argument?",
+      "options": [
+        "The bottom line is…",
+        "Speaking of which…",
+        "Little did I know…",
+        "By the way…"
+      ],
+      "answer": 0,
+      "explanation": "'The bottom line is' introduces the key conclusion."
+    },
+    {
+      "question": "\"It costs nothing and saves time. Honestly, it's a ___.\"",
+      "options": [
+        "brain drain",
+        "no-mind",
+        "brainstorm",
+        "no-brainer"
+      ],
+      "answer": 3,
+      "explanation": "'A no-brainer' = an obviously good choice."
+    },
+    {
+      "question": "Which proposal sounds most collaborative?",
+      "options": [
+        "You must accept a pilot.",
+        "We will do a pilot project.",
+        "What if we started with a pilot project?",
+        "Pilot. Now."
+      ],
+      "answer": 2,
+      "explanation": "'What if we…?' invites agreement rather than imposing."
+    },
+    {
+      "question": "\"___ if you never had to commute again.\"",
+      "options": [
+        "To imagine",
+        "Imagine",
+        "Imaging",
+        "Image"
+      ],
+      "answer": 1,
+      "explanation": "'Imagine if…' creates a vision for the listener."
+    },
+    {
+      "question": "Which persuasive technique is 'Imagine if…' an example of?",
+      "options": [
+        "Helping the audience visualise the benefit",
+        "Changing the subject",
+        "Giving statistics",
+        "Apologising"
+      ],
+      "answer": 0,
+      "explanation": "It makes the listener picture the outcome."
+    }
+  ],
+  "writing": {
+    "prompt": "Write a short pitch (as if to investors or your boss) for a product, service or idea you believe in. Make it persuasive.",
+    "minWords": 130
+  },
+  "speaking": {
+    "scenario": "A startup pitch competition: you have 5 minutes to convince a panel of investors.",
+    "aiRole": "Victoria, a tough venture capitalist who interrupts with questions about the market, competition and money, and is hard to impress.",
+    "userRole": "A founder pitching your startup idea (invent one or use a real idea).",
+    "goal": "Win the investor's interest using persuasive language and handling tough questions."
+  }
+}

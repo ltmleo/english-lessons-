@@ -1,0 +1,114 @@
+{
+  "id": 17,
+  "title": "Giving constructive feedback",
+  "skill": "Feedback language",
+  "hook": "Dar feedback em inglês sem soar duro (ou vago demais) é uma habilidade de liderança. Estas frases são padrão em empresas internacionais.",
+  "intro": "Constructive feedback in English-speaking workplaces tends to be specific and forward-looking. Instead of 'This is bad', people say 'One thing that would make this even stronger is…'.\n\nA common structure is: what worked well → what could be improved → a concrete suggestion. Questions like 'Have you considered…?' let the other person own the solution.",
+  "points": [
+    {
+      "expression": "What worked really well was…",
+      "meaning": "starts with specific praise",
+      "example": "What worked really well was your opening story.",
+      "detect": [
+        "what worked well",
+        "what worked really well",
+        "worked really well",
+        "worked well"
+      ]
+    },
+    {
+      "expression": "One thing that would make this even stronger is…",
+      "meaning": "suggests improvement positively",
+      "example": "One thing that would make this even stronger is more data.",
+      "detect": [
+        "even stronger",
+        "even better"
+      ]
+    },
+    {
+      "expression": "Have you considered…?",
+      "meaning": "suggests an alternative as a question",
+      "example": "Have you considered starting with the conclusion?",
+      "detect": [
+        "have you considered",
+        "have you thought about"
+      ]
+    },
+    {
+      "expression": "I'd encourage you to…",
+      "meaning": "gentle but clear recommendation",
+      "example": "I'd encourage you to share your ideas more often in meetings.",
+      "detect": [
+        "i'd encourage you",
+        "i would encourage you"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which feedback is the most constructive?",
+      "options": [
+        "It's fine, whatever.",
+        "One thing that would make this even stronger is a clearer conclusion.",
+        "Your conclusion is bad.",
+        "I don't like it."
+      ],
+      "answer": 1,
+      "explanation": "It's specific and forward-looking."
+    },
+    {
+      "question": "\"Have you considered ___ the meeting shorter?\"",
+      "options": [
+        "making",
+        "to make",
+        "made",
+        "make"
+      ],
+      "answer": 0,
+      "explanation": "'Consider' is followed by -ing."
+    },
+    {
+      "question": "\"I'd encourage you ___ for the promotion.\"",
+      "options": [
+        "for applying",
+        "applying",
+        "apply",
+        "to apply"
+      ],
+      "answer": 3,
+      "explanation": "'Encourage someone to + verb'."
+    },
+    {
+      "question": "What's a typical structure for constructive feedback?",
+      "options": [
+        "Criticism → criticism → silence",
+        "Praise only",
+        "Positive → improvement → concrete suggestion",
+        "Improvement only, no specifics"
+      ],
+      "answer": 2,
+      "explanation": "Balanced and specific feedback is most effective."
+    },
+    {
+      "question": "Why are questions like 'Have you considered…?' effective?",
+      "options": [
+        "They are more aggressive",
+        "They let the other person own the solution",
+        "They hide your opinion completely",
+        "They avoid giving any feedback"
+      ],
+      "answer": 1,
+      "explanation": "Questions invite reflection rather than imposing."
+    }
+  ],
+  "writing": {
+    "prompt": "A colleague (or classmate) shared a presentation draft with you. It has good ideas but is too long and disorganised. Write feedback that is honest, kind and useful.",
+    "minWords": 120
+  },
+  "speaking": {
+    "scenario": "A one-on-one meeting where you, as team lead, give feedback to a team member who is talented but often misses deadlines.",
+    "aiRole": "Chris, a defensive but talented team member who gives excuses and reacts emotionally to criticism.",
+    "userRole": "A team lead giving balanced, constructive feedback.",
+    "goal": "Deliver honest feedback, keep Chris motivated and agree on a concrete improvement plan."
+  }
+}

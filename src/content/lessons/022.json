@@ -1,0 +1,117 @@
+{
+  "id": 22,
+  "title": "Idioms about time and money",
+  "skill": "Business idioms",
+  "hook": "'Cortar caminho' em qualidade, 'empatar' os custos, 'valer a pena' no longo prazo… Idiomas de tempo e dinheiro são onipresentes em conversas de negócios.",
+  "intro": "Money and time idioms are everywhere in business English, from boardrooms to casual chats about personal finance. They often express judgement: 'cutting corners' is negative, 'paying off' is positive.\n\nThese idioms are relatively neutral and safe to use in professional contexts.",
+  "points": [
+    {
+      "expression": "in the long run",
+      "meaning": "over a long period of time",
+      "example": "Investing in training saves money in the long run.",
+      "detect": [
+        "in the long run",
+        "long run"
+      ]
+    },
+    {
+      "expression": "cut corners",
+      "meaning": "do something cheaply or carelessly",
+      "example": "They cut corners on safety to save money.",
+      "detect": [
+        "cut corners",
+        "cutting corners",
+        "cuts corners"
+      ]
+    },
+    {
+      "expression": "break even",
+      "meaning": "make neither profit nor loss",
+      "example": "We expect to break even in the second year.",
+      "detect": [
+        "break even",
+        "broke even",
+        "breaking even",
+        "breaks even"
+      ]
+    },
+    {
+      "expression": "pay off",
+      "meaning": "eventually bring good results",
+      "example": "All that hard work finally paid off.",
+      "detect": [
+        "pay off",
+        "paid off",
+        "paying off",
+        "pays off"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "\"Buying cheap shoes costs more ___ because you need to replace them.\"",
+      "options": [
+        "for long run",
+        "in a long way",
+        "in the long run",
+        "at the long time"
+      ],
+      "answer": 2,
+      "explanation": "'In the long run' = over a long period."
+    },
+    {
+      "question": "\"The builders ___ and now the roof leaks.\"",
+      "options": [
+        "cut the edges",
+        "cut corners",
+        "turned corners",
+        "cut costs off"
+      ],
+      "answer": 1,
+      "explanation": "'Cut corners' = do a job badly to save time or money."
+    },
+    {
+      "question": "\"The restaurant made no profit and no loss in its first year. It ___.\"",
+      "options": [
+        "broke even",
+        "broke down",
+        "broke up",
+        "broke out"
+      ],
+      "answer": 0,
+      "explanation": "'Break even' = neither profit nor loss."
+    },
+    {
+      "question": "\"Her decision to learn English ___ when she got a job abroad.\"",
+      "options": [
+        "paid back",
+        "paid out",
+        "paid up",
+        "paid off"
+      ],
+      "answer": 3,
+      "explanation": "'Pay off' = bring good results."
+    },
+    {
+      "question": "Which idiom has a NEGATIVE meaning?",
+      "options": [
+        "break even",
+        "in the long run",
+        "cut corners",
+        "pay off"
+      ],
+      "answer": 2,
+      "explanation": "Cutting corners implies poor quality."
+    }
+  ],
+  "writing": {
+    "prompt": "Write about a time you (or someone you know) invested time or money in something. Did it pay off? Were corners cut? What did you learn about the long run?",
+    "minWords": 120
+  },
+  "speaking": {
+    "scenario": "A meeting with a business partner about whether to open a second branch of your small café.",
+    "aiRole": "Jamie, a cautious business partner worried about costs, risks and how long it will take to see a return.",
+    "userRole": "An optimistic co-owner who believes in expanding.",
+    "goal": "Convince your partner using arguments about profit, risks and long-term results with today's idioms."
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": 6,
+  "title": "False friends that trap Brazilians",
+  "skill": "False cognates",
+  "hook": "'Actually' não é 'atualmente'. 'Pretend' não é 'pretender'. Esses erros passam despercebidos até no nível avançado — e mudam completamente o sentido da frase.",
+  "intro": "False friends are words that look like Portuguese words but mean something different. Even advanced speakers slip on them under pressure, and the result can be confusing or even embarrassing.\n\nToday we fix four of the most common ones and their correct equivalents.",
+  "points": [
+    {
+      "expression": "actually",
+      "meaning": "in fact / na verdade (NOT 'atualmente' = currently/nowadays)",
+      "example": "Actually, I'm not from São Paulo — I'm from Recife.",
+      "detect": [
+        "actually"
+      ]
+    },
+    {
+      "expression": "eventually",
+      "meaning": "in the end / finalmente, após algum tempo (NOT 'eventualmente' = occasionally)",
+      "example": "We eventually found a solution after three weeks.",
+      "detect": [
+        "eventually"
+      ]
+    },
+    {
+      "expression": "intend to",
+      "meaning": "to plan to / pretender (NOT 'pretend' = fingir)",
+      "example": "I intend to apply for a master's degree next year.",
+      "detect": [
+        "intend to",
+        "intends to",
+        "intended to",
+        "intention"
+      ]
+    },
+    {
+      "expression": "currently",
+      "meaning": "at the moment / atualmente",
+      "example": "I'm currently working on a project in fintech.",
+      "detect": [
+        "currently"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "\"I ___ work at a bank, but I want to change careers.\" (atualmente)",
+      "options": [
+        "actually",
+        "presently to",
+        "currently",
+        "eventually"
+      ],
+      "answer": 2,
+      "explanation": "'Atualmente' = currently. 'Actually' means 'na verdade'."
+    },
+    {
+      "question": "\"I ___ to move abroad next year.\" (pretendo)",
+      "options": [
+        "attend",
+        "intend",
+        "extend",
+        "pretend"
+      ],
+      "answer": 1,
+      "explanation": "'Pretend' means 'fingir'. 'Pretender' = intend / plan."
+    },
+    {
+      "question": "\"We waited for hours, but ___ the doctor saw us.\"",
+      "options": [
+        "eventually",
+        "possibly",
+        "occasionally",
+        "actually"
+      ],
+      "answer": 0,
+      "explanation": "'Eventually' = in the end, after a long time."
+    },
+    {
+      "question": "What does 'I'll assist the meeting' mean to a native speaker?",
+      "options": [
+        "I'll record the meeting.",
+        "I'll skip the meeting.",
+        "I'll watch the meeting.",
+        "I'll help with the meeting."
+      ],
+      "answer": 3,
+      "explanation": "'Assist' = help. 'Assistir' a meeting = attend; a film = watch."
+    },
+    {
+      "question": "Which sentence uses 'actually' correctly?",
+      "options": [
+        "Actually I live in Lisbon since 2020.",
+        "The actually situation is bad.",
+        "I thought it was easy, but actually it's quite hard.",
+        "Actually, the inflation is high in Brazil these days."
+      ],
+      "answer": 2,
+      "explanation": "'Actually' introduces a contrast with what was expected: 'na verdade'."
+    }
+  ],
+  "writing": {
+    "prompt": "Write a short professional bio (for LinkedIn or a conference) about your current job, your career so far, and your plans. Use today's words correctly — and avoid the false friends!",
+    "minWords": 110
+  },
+  "speaking": {
+    "scenario": "A networking event at an international conference. You meet someone new who is curious about your career.",
+    "aiRole": "Olivia, a friendly Australian consultant who asks lots of questions about what you do now, what you used to do and your future plans.",
+    "userRole": "A professional introducing yourself and your career.",
+    "goal": "Talk about your present, past and future career naturally, using actually, currently, eventually and intend to correctly."
+  }
+}

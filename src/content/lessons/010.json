@@ -1,0 +1,109 @@
+{
+  "id": 10,
+  "title": "Contrast linkers: whereas, albeit, nonetheless",
+  "skill": "Advanced contrast linkers",
+  "hook": "'But' e 'however' são ótimos, mas um texto C1 precisa de variedade. Hoje você aprende conectores de contraste que elevam o nível da sua escrita.",
+  "intro": "Contrast linkers differ in grammar, not just in meaning. 'Whereas' connects two clauses in one sentence. 'Nonetheless' and 'even so' start a new sentence or clause. 'Albeit' is followed by an adjective or adverbial phrase, not a full clause: \"a small, albeit important, change\".\n\nMastering where each fits is what makes your writing flow.",
+  "points": [
+    {
+      "expression": "whereas",
+      "meaning": "compares two contrasting facts",
+      "example": "My brother loves cities, whereas I prefer the countryside.",
+      "detect": [
+        "whereas"
+      ]
+    },
+    {
+      "expression": "albeit",
+      "meaning": "although (+ adjective/phrase, no full clause)",
+      "example": "It was a success, albeit a limited one.",
+      "detect": [
+        "albeit"
+      ]
+    },
+    {
+      "expression": "nonetheless / nevertheless",
+      "meaning": "despite what was just said",
+      "example": "The plan is risky. Nonetheless, we should try it.",
+      "detect": [
+        "nonetheless",
+        "nevertheless"
+      ]
+    },
+    {
+      "expression": "even so",
+      "meaning": "despite that (more spoken)",
+      "example": "The hotel was expensive. Even so, it was worth it.",
+      "detect": [
+        "even so"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "\"The first proposal was cheap, ___ the second was more reliable.\"",
+      "options": [
+        "despite",
+        "albeit",
+        "whereas",
+        "nonetheless"
+      ],
+      "answer": 2,
+      "explanation": "'Whereas' joins two contrasting clauses in one sentence."
+    },
+    {
+      "question": "\"The project was completed, ___ two weeks late.\"",
+      "options": [
+        "even so",
+        "albeit",
+        "however that",
+        "whereas"
+      ],
+      "answer": 1,
+      "explanation": "'Albeit' + short phrase (two weeks late), no full clause."
+    },
+    {
+      "question": "\"The results were disappointing. ___, the team learned a lot.\"",
+      "options": [
+        "Nonetheless",
+        "Whereas",
+        "Albeit",
+        "Although"
+      ],
+      "answer": 0,
+      "explanation": "'Nonetheless' starts a new sentence to contrast with the previous one."
+    },
+    {
+      "question": "Which sentence is INCORRECT?",
+      "options": [
+        "It was a good, albeit short, presentation.",
+        "It was short, whereas the other one was long.",
+        "It was short. Even so, it was good.",
+        "It was good albeit it was short."
+      ],
+      "answer": 3,
+      "explanation": "'Albeit' can't be followed by a full clause (it was short)."
+    },
+    {
+      "question": "Which linker is most typical of informal speech?",
+      "options": [
+        "Notwithstanding",
+        "Nonetheless",
+        "Even so",
+        "Albeit"
+      ],
+      "answer": 2,
+      "explanation": "'Even so' is common in conversation; the others are more formal."
+    }
+  ],
+  "writing": {
+    "prompt": "Compare living in a big city with living in a small town. Write a balanced paragraph or two using today's contrast linkers.",
+    "minWords": 130
+  },
+  "speaking": {
+    "scenario": "A podcast interview where you are the guest, comparing life in Brazil with life in another country you know.",
+    "aiRole": "Jordan, a curious podcast host who asks you to compare cultures, cities and lifestyles, pressing for nuance.",
+    "userRole": "A guest on the podcast sharing balanced opinions.",
+    "goal": "Give nuanced comparisons using whereas, albeit, nonetheless and even so."
+  }
+}

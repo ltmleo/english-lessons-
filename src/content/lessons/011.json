@@ -1,0 +1,112 @@
+{
+  "id": 11,
+  "title": "Idioms for tough challenges",
+  "skill": "Idioms of difficulty",
+  "hook": "Idiomas bem usados mostram domínio cultural do inglês. Hoje: expressões para falar de desafios difíceis — perfeitas para entrevistas e conversas sobre trabalho.",
+  "intro": "Idioms are most effective when used sparingly and in the right context. One well-placed idiom in a conversation makes you sound fluent; five in a row make you sound like a textbook.\n\nToday's idioms all describe difficulty — useful whenever you talk about projects, goals or personal struggles.",
+  "points": [
+    {
+      "expression": "a tall order",
+      "meaning": "a very difficult request or task",
+      "example": "Finishing the app in two weeks is a tall order.",
+      "detect": [
+        "a tall order"
+      ]
+    },
+    {
+      "expression": "an uphill battle",
+      "meaning": "a long, difficult struggle",
+      "example": "Changing the company culture will be an uphill battle.",
+      "detect": [
+        "uphill battle",
+        "uphill struggle"
+      ]
+    },
+    {
+      "expression": "the tip of the iceberg",
+      "meaning": "a small visible part of a much bigger problem",
+      "example": "These complaints are just the tip of the iceberg.",
+      "detect": [
+        "tip of the iceberg"
+      ]
+    },
+    {
+      "expression": "bite off more than you can chew",
+      "meaning": "take on more than you can handle",
+      "example": "I bit off more than I could chew with three projects at once.",
+      "detect": [
+        "bite off more than",
+        "bit off more than",
+        "biting off more than",
+        "bitten off more than"
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "\"Getting fluent in six months while working full-time? That's ___.\"",
+      "options": [
+        "a high order",
+        "a big tall",
+        "a tall story",
+        "a tall order"
+      ],
+      "answer": 3,
+      "explanation": "'A tall order' = a very difficult demand."
+    },
+    {
+      "question": "\"The bugs we found are just ___ — the whole system needs rewriting.\"",
+      "options": [
+        "the top of the mountain",
+        "the head of the iceberg",
+        "the tip of the iceberg",
+        "the edge of the ice"
+      ],
+      "answer": 2,
+      "explanation": "'The tip of the iceberg' = a small part of a bigger problem."
+    },
+    {
+      "question": "\"She accepted four freelance jobs and now she's exhausted. She ___.\"",
+      "options": [
+        "bit the bullet",
+        "bit off more than she could chew",
+        "chewed the fat",
+        "bit her tongue"
+      ],
+      "answer": 1,
+      "explanation": "Taking on too much = biting off more than you can chew."
+    },
+    {
+      "question": "Which situation best fits 'an uphill battle'?",
+      "options": [
+        "Convincing a conservative board to adopt a radical new strategy",
+        "Ordering a pizza",
+        "Winning a game you were sure to win",
+        "Finishing an easy task early"
+      ],
+      "answer": 0,
+      "explanation": "An uphill battle is a long, hard struggle against resistance."
+    },
+    {
+      "question": "Which is the BEST advice about using idioms?",
+      "options": [
+        "Use as many as possible to impress",
+        "Translate Portuguese idioms literally",
+        "Never use idioms at C1",
+        "Use one well-chosen idiom where it fits naturally"
+      ],
+      "answer": 3,
+      "explanation": "Idioms work best sparingly and in context."
+    }
+  ],
+  "writing": {
+    "prompt": "Write about the most challenging project or period of your life. What made it hard? What did you learn? Use today's idioms naturally.",
+    "minWords": 130
+  },
+  "speaking": {
+    "scenario": "A mentoring session with a senior professional in your field. You're overwhelmed by a difficult goal.",
+    "aiRole": "Grace, an experienced mentor who listens carefully, asks how big the challenge really is, and challenges you to prioritise.",
+    "userRole": "A professional who has taken on too much and is struggling.",
+    "goal": "Describe your challenges vividly using idioms, and work out a plan with your mentor."
+  }
+}
