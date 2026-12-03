@@ -1,5 +1,5 @@
 /** Day #1 of the global calendar. Everyone sees the same lesson on the same local date. */
-export const LAUNCH_DATE = '2026-12-01';
+export const LAUNCH_DATE = '2026-12-03';
 const MS_PER_DAY = 86_400_000;
 
 /** Local calendar date as YYYY-MM-DD (en-CA formats ISO-style). */

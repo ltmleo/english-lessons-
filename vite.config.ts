@@ -3,7 +3,7 @@ import { VitePWA } from 'vite-plugin-pwa';
 
 // GitHub Pages serves project sites under /<repo>/. Override with BASE_PATH if
 // the repo is renamed or a custom domain is used (BASE_PATH=/).
-const base = process.env.BASE_PATH ?? '/english-lessons-/';
+const base = process.env.BASE_PATH ?? '/omelette-daily-english/';
 
 export default defineConfig({
   base,
